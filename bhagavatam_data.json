@@ -1,0 +1,2256 @@
+{
+  "series": "Srimad Bhagavatam Discourse Series by Vidwan Ganeshabhatta Hobli",
+  "channel": "GIPA Live Events",
+  "totalVideos": 167,
+  "characters": [
+    {
+      "name": "Krishna",
+      "count": 58
+    },
+    {
+      "name": "Uddhava",
+      "count": 34
+    },
+    {
+      "name": "Brahma",
+      "count": 22
+    },
+    {
+      "name": "Narada",
+      "count": 18
+    },
+    {
+      "name": "Indra",
+      "count": 17
+    },
+    {
+      "name": "Rama",
+      "count": 13
+    },
+    {
+      "name": "Vishnu",
+      "count": 12
+    },
+    {
+      "name": "Gopis",
+      "count": 11
+    },
+    {
+      "name": "Avadhuta",
+      "count": 10
+    },
+    {
+      "name": "Balarama",
+      "count": 8
+    },
+    {
+      "name": "Kamsa",
+      "count": 8
+    },
+    {
+      "name": "Parikshit",
+      "count": 8
+    },
+    {
+      "name": "Yudhishthira",
+      "count": 8
+    },
+    {
+      "name": "Shiva",
+      "count": 7
+    },
+    {
+      "name": "Devaki",
+      "count": 6
+    },
+    {
+      "name": "Nanda",
+      "count": 6
+    },
+    {
+      "name": "Prahlada",
+      "count": 6
+    },
+    {
+      "name": "Bali",
+      "count": 5
+    },
+    {
+      "name": "Hiranyakashipu",
+      "count": 5
+    },
+    {
+      "name": "Janaka",
+      "count": 5
+    },
+    {
+      "name": "Shukacharya",
+      "count": 5
+    },
+    {
+      "name": "Devahuti",
+      "count": 4
+    },
+    {
+      "name": "Gajendra",
+      "count": 4
+    },
+    {
+      "name": "Jarasandha",
+      "count": 4
+    },
+    {
+      "name": "Markandeya",
+      "count": 4
+    },
+    {
+      "name": "Kapila",
+      "count": 3
+    },
+    {
+      "name": "Narasimha",
+      "count": 3
+    },
+    {
+      "name": "Suta Puranika",
+      "count": 3
+    },
+    {
+      "name": "Vritrasura",
+      "count": 3
+    },
+    {
+      "name": "Yashoda",
+      "count": 3
+    },
+    {
+      "name": "Akrura",
+      "count": 2
+    },
+    {
+      "name": "Bhishma",
+      "count": 2
+    },
+    {
+      "name": "Dhruva",
+      "count": 2
+    },
+    {
+      "name": "Janamejaya",
+      "count": 2
+    },
+    {
+      "name": "Kaliya",
+      "count": 2
+    },
+    {
+      "name": "Kuchela (Sudama)",
+      "count": 2
+    },
+    {
+      "name": "Kunti",
+      "count": 2
+    },
+    {
+      "name": "Maitreya",
+      "count": 2
+    },
+    {
+      "name": "Muchukunda",
+      "count": 2
+    },
+    {
+      "name": "Shishupala",
+      "count": 2
+    },
+    {
+      "name": "Trivakra (Kubja)",
+      "count": 2
+    },
+    {
+      "name": "Vamana",
+      "count": 2
+    },
+    {
+      "name": "Vedavyasa",
+      "count": 2
+    },
+    {
+      "name": "Vidura",
+      "count": 2
+    },
+    {
+      "name": "Arjuna",
+      "count": 1
+    },
+    {
+      "name": "Ashwatthama",
+      "count": 1
+    },
+    {
+      "name": "Bhakti Devi",
+      "count": 1
+    },
+    {
+      "name": "Bhasmasura / Vrikasura",
+      "count": 1
+    },
+    {
+      "name": "Chyavana",
+      "count": 1
+    },
+    {
+      "name": "Dhritarashtra",
+      "count": 1
+    },
+    {
+      "name": "Dhundhukari",
+      "count": 1
+    },
+    {
+      "name": "Duryodhana",
+      "count": 1
+    },
+    {
+      "name": "Gandhari",
+      "count": 1
+    },
+    {
+      "name": "Gokarna",
+      "count": 1
+    },
+    {
+      "name": "Hanuman",
+      "count": 1
+    },
+    {
+      "name": "Jatayu",
+      "count": 1
+    },
+    {
+      "name": "Kalayavana",
+      "count": 1
+    },
+    {
+      "name": "Nriga",
+      "count": 1
+    },
+    {
+      "name": "Pradyumna",
+      "count": 1
+    },
+    {
+      "name": "Rukmini",
+      "count": 1
+    },
+    {
+      "name": "Satyabhama",
+      "count": 1
+    },
+    {
+      "name": "Shaunaka",
+      "count": 1
+    },
+    {
+      "name": "Takshaka",
+      "count": 1
+    }
+  ],
+  "videos": [
+    {
+      "id": 1,
+      "title": "Srimadbhagavata Saptaha- 1/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 1 (Canto 1)",
+      "kannada": "ಶ್ರೀಮದ್ಭಾಗವತದ ಪರಿಚಯ, ಮಹಾಭಾರತ ಯುದ್ಧದ ಅಂತ್ಯ, ಅಶ್ವತ್ಥಾಮನಿಂದ ಉಪಪಾಂಡವರ ಹತ್ಯೆ ಮತ್ತು ಉತ್ತರೆಯ ಗರ್ಭದಲ್ಲಿದ್ದ ಪರೀಕ್ಷಿತನ ರಕ್ಷಣೆ, ಕುಂತೀ ಸ್ತುತಿ ಹಾಗೂ ಭೀಷ್ಮರ ಶರಶಯ್ಯೆಯ ಪ್ರಸಂಗ.",
+      "english": "Introduction to Srimad Bhagavatam, the end of the Mahabharata war, Ashwatthama killing the Upapandavas, Krishna protecting Parikshit in Uttara's womb, Kunti Stuti, and Bhishma on the bed of arrows.",
+      "characters": [
+        "Krishna",
+        "Parikshit",
+        "Bhishma",
+        "Kunti",
+        "Ashwatthama"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Srimadbhagavata Saptaha- 2/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 1 (Canto 1)",
+      "kannada": "ಭೀಷ್ಮ ಸ್ತುತಿ ಮತ್ತು ಅವರ ನಿರ್ಯಾಣ, ಧರ್ಮರಾಜನ ಪಟ್ಟಾಭಿಷೇಕ, ವಿದುರನ ಆಗಮನ ಮತ್ತು ಮಾಂಡವ್ಯ ಮುನಿಗಳ ಕಥೆ, ಪರೀಕ್ಷಿತನ ಜನನ, ಧೃತರಾಷ್ಟ್ರನ ವೈರಾಗ್ಯ, ಪಾಂಡವರ ಮಹಾಪ್ರಸ್ಥಾನ, ಕಲಿ ನಿಗ್ರಹ ಹಾಗೂ ಶಮೀಕ ಮುನಿಯ ಪುತ್ರ ಶೃಂಗಿಯಿಂದ ಪರೀಕ್ಷಿತನಿಗೆ ಶಾಪ.",
+      "english": "Bhishma Stuti and his passing, Yudhishthira's coronation, Vidura's return and the story of Sage Mandavya, birth of Parikshit, Dhritarashtra's renunciation, Pandavas' final journey, Parikshit subduing Kali, and Shringi's curse on Parikshit.",
+      "characters": [
+        "Parikshit",
+        "Yudhishthira",
+        "Bhishma",
+        "Vidura",
+        "Dhritarashtra"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Srimadbhagavata Saptaha- 3/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 1 (Canto 1)",
+      "kannada": "ಪರೀಕ್ಷಿತನ ಪಶ್ಚಾತ್ತಾಪ ಮತ್ತು ಗಂಗಾ ತೀರದಲ್ಲಿ ಪ್ರಾಯೋಪವೇಶ, ಉಪವಾಸ ಮತ್ತು ಏಕಾದಶಿ ವ್ರತದ ಮಹತ್ವ, ಪುರಾಣಗಳು ಹಾಗೂ ಇತಿಹಾಸಗಳ ಪರಿಚಯ, ವೇದವ್ಯಾಸರ ಖಿನ್ನತೆ ಮತ್ತು ನಾರದರ ಉಪದೇಶ, ಹಾಗೂ ಶುಕಮುನಿಗಳ ಜನನ ಮತ್ತು ವೈರಾಗ್ಯ.",
+      "english": "Parikshit's repentance and fasting unto death on the banks of the Ganga, significance of fasting and Ekadashi, overview of Puranas and Itihasas, Vyasa's despondency and Narada's advice, and the birth and renunciation of Shuka Maharshi.",
+      "characters": [
+        "Parikshit",
+        "Shukacharya",
+        "Narada",
+        "Vedavyasa"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Srimadbhagavata Saptaha- 4/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 1 & 2 (Canto 1 & 2)",
+      "kannada": "ಭಾಗವತ ಶ್ರವಣದ ಫಲ ಮತ್ತು ಸಪ್ತಾಹದ ಮಹತ್ವ, ನೈಮಿಷಾರಣ್ಯದಲ್ಲಿ ಶೌನಕಾದಿ ಋಷಿಗಳು ಮತ್ತು ಸೂತ ಪುರಾಣಿಕರ ಸಂವಾದ, ಗಂಗಾ ತೀರಕ್ಕೆ ಶುಕಮುನಿಗಳ ಆಗಮನ, ಹಾಗೂ ಮರಣಾಸನ್ನ ಮನುಷ್ಯನ ಕರ್ತವ್ಯದ ಬಗ್ಗೆ ಪರೀಕ್ಷಿತನ ಪ್ರಶ್ನೆಗೆ ಶುಕರ ಉತ್ತರ.",
+      "english": "Benefits of listening to Bhagavatam and the Saptaha tradition, dialogue between Shaunaka and Suta Puranika in Naimisharanya, arrival of Shuka Maharshi at the Ganga, and Shuka's answer to Parikshit on what a dying person should do.",
+      "characters": [
+        "Parikshit",
+        "Shukacharya",
+        "Suta Puranika",
+        "Shaunaka"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Srimadbhagavata Saptaha- 5/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 2 (Canto 2)",
+      "kannada": "ಪ್ರವೃತ್ತಿ ಮತ್ತು ನಿವೃತ್ತಿ ಮಾರ್ಗ, ಸಗುಣ ಮತ್ತು ನಿರ್ಗುಣ ಬ್ರಹ್ಮ ಉಪಾಸನೆ, ಖಟ್ವಾಂಗ ಮಹಾರಾಜನ ಕಥೆ, ಸತ್ಸಂಗದ ಮಹತ್ವ, ಅಷ್ಟಾಂಗ ಯೋಗ, ವಿರಾಟ್ ಸ್ವರೂಪದ ಧ್ಯಾನ, ಚತುಃಶ್ಲೋಕಿ ಭಾಗವತ (ಭಾಗವತದ ಸಾರ), ಹಾಗೂ ಬ್ರಹ್ಮ-ನಾರದರ ಸೃಷ್ಟಿ ವಿಚಾರ ಸಂವಾದ.",
+      "english": "Paths of action and renunciation, Saguna and Nirguna meditation, story of King Khatvanga, importance of Satsang, Ashtanga Yoga, meditating on the Virat Swaroopa, Chatushloki Bhagavatam (essence of Bhagavatam), and Brahma-Narada dialogue on creation.",
+      "characters": [
+        "Narada",
+        "Brahma"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Srimadbhagavata Saptaha- 6/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ವಿದುರ-ಉದ್ಧವರ ಭೇಟಿ, ವಿದುರ-ಮೈತ್ರೇಯರ ಸಂವಾದ, ಬ್ರಹ್ಮನ ಸೃಷ್ಟಿ ಕ್ರಮ (ಮಹತ್ತತ್ತ್ವ, ಅಹಂಕಾರ, ಪಂಚಭೂತಗಳು, ಇಂದ್ರಿಯಗಳು), ಸಸ್ಯಗಳು, ಪ್ರಾಣಿಗಳು, ಪಕ್ಷಿಗಳು ಮತ್ತು ಮನುಷ್ಯರ ಸೃಷ್ಟಿ ವಿವರಣೆ.",
+      "english": "Meeting of Vidura and Uddhava, dialogue between Vidura and Sage Maitreya, and Brahma's process of creation (Mahat, Ahankara, five elements, senses, plants, animals, birds, and human beings).",
+      "characters": [
+        "Brahma",
+        "Uddhava",
+        "Vidura",
+        "Indra",
+        "Maitreya"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Srimadbhagavata Saptaha- 7/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಕಾಲಮಾನ ಮತ್ತು ಕಾಲದ ಸ್ವರೂಪ (ಪರಮಾಣು, ತ್ರುಟಿ, ಮುಹೂರ್ತ, ಯಾಮ, ಆಯನ, ನಾಲ್ಕು ಯುಗಗಳು, ಮನ್ವಂತರ, ಕಲ್ಪ), ಸನಕಾದಿಗಳ ಉತ್ಪತ್ತಿ, ರುದ್ರನ ಅವತಾರ ಹಾಗೂ ದಶ ಪ್ರಜಾಪತಿಗಳ (ಮಾನಸ ಪುತ್ರರ) ಸೃಷ್ಟಿ.",
+      "english": "Concept and measurement of Time (from Paramanu/Truti to Yugas, Manvantaras, and Kalpa), origin of the four Kumaras (Sanakadis), manifestation of Rudra, and creation of the ten Prajapatis (mind-born sons of Brahma).",
+      "characters": [
+        "Brahma",
+        "Shiva"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Srimadbhagavata Saptaha- 8/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಬ್ರಹ್ಮನಿಂದ ನಾಲ್ಕು ವೇದಗಳು, ನಾಲ್ಕು ಆಶ್ರಮಗಳು (ಬ್ರಹ್ಮಚರ್ಯ, ಗಾರ್ಹಸ್ಥ್ಯ, ವಾನಪ್ರಸ್ಥ, ಸನ್ಯಾಸ) ಮತ್ತು ಸ್ವಾಯಂಭುವ ಮನುವಿನ ಸೃಷ್ಟಿ, ಭೂಮಿಯು ನೀರಿನಲ್ಲಿ ಮುಳುಗಿದಾಗ ವರಾಹ ಅವತಾರದ ಪ್ರಕಟಣೆ.",
+      "english": "Origin of the four Vedas from Brahma, the four Ashramas (stages of life), creation of Swayambhuva Manu and Shatarupa, and the manifestation of Lord Varaha when the Earth submerged in water.",
+      "characters": [
+        "Brahma"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Srimadbhagavata Saptaha- 9/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಹಿರಣ್ಯಾಕ್ಷ ಮತ್ತು ಹಿರಣ್ಯಕಶಿಪುವಿನ ಜನನ (ಕಶ್ಯಪ-ದಿತಿಯರ ಕಥೆ), ಜಯ-ವಿಜಯರಿಗೆ ಸನಕಾದಿ ಮುನಿಗಳಿಂದ ಶಾಪ, ಹಾಗೂ ಭಗವಂತನ ಅವತಾರದ ರಹಸ್ಯ ಮತ್ತು ಹಿರಣ್ಯಾಕ್ಷನ ವಧೆಯ ಹಿನ್ನೆಲೆ.",
+      "english": "Birth of Hiranyaksha and Hiranyakashipu (story of Kashyapa and Diti), the Sanakadis cursing Jaya and Vijaya (gatekeepers of Vaikuntha), the mystery of the Lord's incarnations, and the background to Hiranyaksha's slaying.",
+      "characters": [
+        "Hiranyakashipu"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Srimadbhagavata Saptaha- 10/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಕರ್ದಮ ಪ್ರಜಾಪತಿಯ ತಪಸ್ಸು, ದೇವಹೂತಿಯೊಂದಿಗೆ ವಿವಾಹ, ಕಪಿಲ ವಾಸುದೇವನ ಅವತಾರ ಹಾಗೂ ದೇವಹೂತಿಗೆ ಸಾಂಖ್ಯ ಯೋಗದ (ಪ್ರಕೃತಿ ಮತ್ತು ಪುರುಷ ತತ್ತ್ವ) ಉಪದೇಶದ ಆರಂಭ.",
+      "english": "Penance of Sage Kardama, his marriage to Devahuti, the incarnation of Lord Kapila Vasudeva, and the beginning of the Sankhya Yoga teachings (Prakriti and Purusha) to Devahuti.",
+      "characters": [
+        "Krishna",
+        "Kapila",
+        "Devahuti"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Srimadbhagavata Saptaha- 11/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಬಿಂದು ಸರೋವರದಲ್ಲಿ ಕರ್ದಮರ ಸನ್ಯಾಸ, ತಾಯಿ ದೇವಹೂತಿಗೆ ಕಪಿಲ ವಾಸುದೇವರ ಉಪದೇಶಾರಂಭ (ಕಪಿಲೋಪದೇಶ), ಮನಸ್ಸಿನ ಬಂಧನ ಮತ್ತು ಮೋಕ್ಷಕ್ಕೆ ಕಾರಣ, ಇಂದ್ರಿಯಗಳ ಸ್ವಭಾವ, ಸತ್ಸಂಗದ ಮಹತ್ವ ಹಾಗೂ ಭಕ್ತಿ ಯೋಗದ ಪರಿಚಯ.",
+      "english": "Kardama taking sannyasa at Bindu Sarovara; Lord Kapila Vasudeva beginning his teachings (Kapilopadesha) to his mother Devahuti; how the mind causes bondage and liberation; nature of the senses; importance of Satsang; and introduction to Bhakti Yoga.",
+      "characters": [
+        "Krishna",
+        "Indra",
+        "Kapila",
+        "Devahuti"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Srimadbhagavata Saptaha- 12/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಭಕ್ತಿ ಯೋಗದ ಲಕ್ಷಣಗಳು, ಸ್ವಧರ್ಮ ಆಚರಣೆಯ ಮಹತ್ವ (ಬ್ರಹ್ಮಚರ್ಯ, ಗಾರ್ಹಸ್ಥ್ಯ ಮುಂತಾದ ಧರ್ಮಗಳು), ಸಂತೋಷ, ಆತ್ಮವಿಚಾರ, ಅಪರಿಗ್ರಹ, ಮಿತ ಆಹಾರ ಹಾಗೂ ಆಧ್ಯಾತ್ಮಿಕ ಸಾಧನೆಗೆ ಸೂಕ್ತವಾದ ವಿವಿಕ್ತ ಕ್ಷೇತ್ರದ (ಏಕಾಂತ ಸ್ಥಳ) ಮಹತ್ವ.",
+      "english": "Characteristics of Bhakti Yoga; importance of performing one's Swadharma (duties across stages of life); contentment, self-inquiry, non-possessiveness, moderation in food, and the value of a quiet, secluded place (Vivikta Kshetra) for spiritual practice.",
+      "characters": [
+        "Brahma"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Srimadbhagavata Saptaha- 13/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಅಷ್ಟಾಂಗ ಯೋಗದ ಅಂಗಗಳಾದ ಯಮ ಮತ್ತು ನಿಯಮಗಳ ವಿವರಣೆ (ಅಹಿಂಸೆ, ಸತ್ಯ, ಅಸ್ತೇಯ, ಬ್ರಹ್ಮಚರ್ಯ, ಅಪರಿಗ್ರಹ, ಶೌಚ, ಸಂತೋಷ, ತಪಸ್ಸು, ಸ್ವಾಧ್ಯಾಯ, ಈಶ್ವರ ಪ್ರಣಿಧಾನ), ಮತ್ತು ಇಂದ್ರಿಯಗಳ ನಿಯಂತ್ರಣ (ಜೀವನದ ಐದು ಇಂದ್ರಿಯಗಳ ಆಕರ್ಷಣೆಯ ದೃಷ್ಟಾಂತ).",
+      "english": "Detailed explanation of Yama and Niyama in Ashtanga Yoga (Ahimsa, Satya, Asteya, Brahmacharya, Aparigraha, Shaucha, Santosha, Tapas, Swadhyaya, Ishwara Pranidhana) and controlling the senses (illustrated with examples of the five sense traps).",
+      "characters": [
+        "Brahma",
+        "Indra"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Srimadbhagavata Saptaha- 14/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಸ್ವಾಧ್ಯಾಯ, ಪುರುಷಾರ್ಚನ, ಮೌನ ವ್ರತ, ಆಸನ, ಪ್ರಾಣಾಯಾಮ (ಪೂರಕ, ಕುಂಭಕ, ರೇಚಕ), ಪ್ರತ್ಯಾಹಾರ ಹಾಗೂ ಧಾರಣೆಯ ವಿವರಣೆ, ಮತ್ತು ಮನಸ್ಸನ್ನು ಶುದ್ಧೀಕರಿಸಿ ಭಗವಂತನ ಲೀಲೆಗಳ ಧ್ಯಾನದಲ್ಲಿ (ವೈಕುಂಠ ಲೀಲಾ ವಿಧಾನ) ನಿಲ್ಲಿಸುವ ಕ್ರಮ.",
+      "english": "Explanation of Swadhyaya (scriptural study), worship, silence (Mauna), Asana, Pranayama (Puraka, Kumbhaka, Rechaka), Pratyahara, and Dharana; and how to purify the mind and fix it on meditating on the Lord's divine pastimes.",
+      "characters": []
+    },
+    {
+      "id": 15,
+      "title": "Srimadbhagavata Saptaha- 15/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಭಗವಂತನ ಸಗುಣ ಧ್ಯಾನ ಕ್ರಮ (ಪಾದಾರವಿಂದದಿಂದ ಮುಖಕಮಲದವರೆಗೆ), ಸಮಾಧಿ ಸ್ಥಿತಿ ಮತ್ತು ಗಾಢ ನಿದ್ರೆಯ ವ್ಯತ್ಯಾಸ, ಜೀವನ್ಮುಕ್ತಿ ಹಾಗೂ ವಿದೇಹ ಮುಕ್ತಿಯ ವಿವರಣೆ, ಮತ್ತು ತಾಮಸ ಹಾಗೂ ರಾಜಸ ಭಕ್ತಿಯ ಲಕ್ಷಣಗಳು.",
+      "english": "Step-by-step Saguna meditation on the Lord's form (from lotus feet to smiling face); difference between Samadhi and deep sleep; explanation of Jivanmukti and Videhamukti; and the traits of Tamasic and Rajasic Bhakti.",
+      "characters": []
+    },
+    {
+      "id": 16,
+      "title": "Srimadbhagavata Saptaha- 16/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಸಾತ್ವಿಕ ಭಕ್ತಿ ಮತ್ತು ನಿರ್ಗುಣ ಭಕ್ತಿಯ ಶ್ರೇಷ್ಠತೆ, ಕಾಮ್ಯ ಕರ್ಮಗಳಿಗಿಂತ ನಿಷ್ಕಾಮ ಭಕ್ತಿಯ ಮಹತ್ವ, ಸಕಲ ಭೂತಗಳಲ್ಲೂ ಭಗವಂತನನ್ನು ಕಾಣುವ ಸಮದರ್ಶನ, ಹಾಗೂ ಸತ್ತ್ವ, ರಜಸ್ಸು ಮತ್ತು ತಮೋಗುಣಗಳ ಪ್ರಭಾವ.",
+      "english": "Greatness of Sattvic and Nirguna Bhakti; superiority of selfless devotion over desire-driven rituals; seeing the Divine in all beings (Samadarshana); and the influence of the three Gunas (Sattva, Rajas, Tamas).",
+      "characters": []
+    },
+    {
+      "id": 17,
+      "title": "Srimadbhagavata Saptaha- 17/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಭಗವಂತನಿಂದ ವಿಮುಖರಾದ ಅಧಮ ಮನುಷ್ಯರ ದುಃಸ್ಥಿತಿ, ಸಂಸಾರದ ವ್ಯಾಮೋಹ, ವೃದ್ಧಾಪ್ಯ ಮತ್ತು ಮರಣಾವಸ್ಥೆಯ ಚಿತ್ರಣ, ಯಮದೂತರ ಆಗಮನ, ಹಾಗೂ ತಾಯಿಯ ಗರ್ಭದಲ್ಲಿ ಜೀವದ ಉತ್ಪತ್ತಿ ಮತ್ತು ತಿಂಗಳಿಂದ ತಿಂಗಳ ಬೆಳವಣಿಗೆ (ಗರ್ಭವಾಸದ ಕಷ್ಟ).",
+      "english": "Plight of those who turn away from the Divine; attachment to worldly life; description of old age and death; arrival of Yamadutas; and the origin, month-by-month development, and suffering of the soul inside the mother's womb.",
+      "characters": []
+    },
+    {
+      "id": 18,
+      "title": "Srimadbhagavata Saptaha- 18/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "(ಈ ವಿಡಿಯೋದ ಶೀರ್ಷಿಕೆ/ಸಬ್‌ಟೈಟಲ್ ಲಭ್ಯವಿಲ್ಲ) ವಿಡಿಯೋ 17 ಮತ್ತು 19 ರ ನಡುವಿನ ಮುಂದುವರಿದ ಭಾಗ — ಗರ್ಭಸ್ಥ ಶಿಶುವಿನ ಸ್ತುತಿ, ಜನನ ಮತ್ತು ಬಾಲ್ಯ-ಯೌವನದ ಸಂಸಾರದ ಬಂಧನದ ವಿವರಣೆ.",
+      "english": "(Captions unavailable for this video) Continuation between Videos 17 and 19 — typically covers the prayers of the baby in the womb, birth, and worldly entanglement in childhood and youth.",
+      "characters": []
+    },
+    {
+      "id": 19,
+      "title": "Srimadbhagavata Saptaha- 19/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ಗರ್ಭೋಪನಿಷತ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ಪ್ರಶ್ನೋತ್ತರ, ಸ್ಥೂಲ-ಸೂಕ್ಷ್ಮ-ಕಾರಣ ಶರೀರಗಳ ವಿವೇಚನೆ (ಆತ್ಮನಿಗೆ ಸಾವಿಲ್ಲ), ಹಾಗೂ ಅಧಮ, ಮಧ್ಯಮ ಮತ್ತು ಉತ್ತಮ ಮನುಷ್ಯರ ಗತಿ — ಸಕಾಮ ಕರ್ಮಯೋಗಿಗಳ ದಕ್ಷಿಣಾಯನ (ಧೂಮ) ಮಾರ್ಗ ಮತ್ತು ಪುನರ್ಜನ್ಮ.",
+      "english": "Q&A on Garbhopaniṣad; distinction between gross, subtle, and causal bodies (the Atman never dies); and the afterlife paths of lower, middling, and higher souls — specifically the Dakshinayana (smoke) path of desire-driven doers leading to rebirth.",
+      "characters": []
+    },
+    {
+      "id": 20,
+      "title": "Srimadbhagavata Saptaha- 20/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 3 (Canto 3)",
+      "kannada": "ನಿಷ್ಕಾಮ ಕರ್ಮಯೋಗಿಗಳ ಉತ್ತರಾಯಣ (ಅರ್ಚಿರಾದಿ) ಮಾರ್ಗ ಮತ್ತು ಕ್ರಮಮುಕ್ತಿ, ಭಕ್ತಿ-ವೈರಾಗ್ಯ-ಜ್ಞಾನಗಳ ಸಮನ್ವಯ, ಕಪಿಲೋಪದೇಶದ ಫಲಶ್ರುತಿ, ಹಾಗೂ ದೇವಹೂತಿಗೆ ಸಿದ್ಧಿ ಮತ್ತು ಮೋಕ್ಷ ಪ್ರಾಪ್ತಿ (ಸ್ಕಂಧ 3 ರ ಸಮಾಪ್ತಿ).",
+      "english": "The Uttarayana (Archiradi) path and gradual liberation (Kramamukti) for selfless practitioners; harmony of Bhakti, Vairagya, and Jnana; fruits of studying Kapilopadesha; and Devahuti attaining spiritual realization and liberation (concluding Canto 3).",
+      "characters": [
+        "Kapila",
+        "Devahuti"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Srimadbhagavata Saptaha- 21/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 4 (Canto 4)",
+      "kannada": "ನಾಲ್ಕನೆಯ ಸ್ಕಂಧದ ಆರಂಭ; ಸ್ವಾಯಂಭುವ ಮನುವಿನ ವಂಶಾವಳಿ (ಆಕೂತಿ, ದೇವಹೂತಿ, ಪ್ರಸೂತಿ), ದಕ್ಷ ಪ್ರಜಾಪತಿ ಮತ್ತು ಸತೀದೇವಿಯ ಕಥೆ, ದಕ್ಷನು ಶಿವನನ್ನು ಅವಮಾನಿಸಿದ ಪ್ರಸಂಗ, ನಂದಿ-ಭೃಗುಗಳ ಶಾಪ ಹಾಗೂ ದಕ್ಷಯಜ್ಞಕ್ಕೆ ಆಹ್ವಾನವಿಲ್ಲದಿದ್ದರೂ ಸತೀದೇವಿ ಹೋಗಲು ನಿರ್ಧರಿಸುವುದು.",
+      "english": "Beginning of Canto 4; lineage of Swayambhuva Manu (Akuti, Devahuti, Prasuti); story of Daksha and Sati; Daksha insulting Lord Shiva; curses exchanged by Nandi and Bhrigu; and Sati deciding to attend Daksha's yajna uninvited.",
+      "characters": [
+        "Shiva",
+        "Nanda",
+        "Devahuti",
+        "Suta Puranika"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Srimadbhagavata Saptaha- 22/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 4 (Canto 4)",
+      "kannada": "ಸತೀದೇವಿಯ ಯೋಗಾಗ್ನಿಯಲ್ಲಿ ದೇಹತ್ಯಾಗ, ವೀರಭದ್ರನ ಉತ್ಪತ್ತಿ ಮತ್ತು ದಕ್ಷಯಜ್ಞದ ಧ್ವಂಸ, ದಕ್ಷನಿಗೆ ಮೇಕೆಯ ತಲೆ ಜೋಡಿಸಿ ಪುನರ್ಜೀವನ ನೀಡುವುದು, ಶಿವನು ದಕ್ಷನನ್ನು ಕ್ಷಮಿಸಿ ಯಜ್ಞ ಪೂರ್ಣಗೊಳಿಸುವುದು ಹಾಗೂ ದಕ್ಷಿಣಾಮೂರ್ತಿ ತತ್ತ್ವದ ಪೀಠಿಕೆ.",
+      "english": "Sati giving up her body through yogic fire; manifestation of Veerabhadra and destruction of Daksha's yajna; Daksha revived with a goat's head; Shiva forgiving Daksha so the yajna completes; and introduction to Dakshinamurthy.",
+      "characters": [
+        "Shiva"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Srimadbhagavata Saptaha- 23/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 4 (Canto 4)",
+      "kannada": "ದಕ್ಷಿಣಾಮೂರ್ತಿ ಸ್ವರೂಪ ಮತ್ತು ಸನಕಾದಿಗಳಿಗೆ ಮೌನ ವ್ಯಾಖ್ಯಾನ, ತ್ರಿಮೂರ್ತಿಗಳ (ಬ್ರಹ್ಮ, ವಿಷ್ಣು, ಮಹೇಶ್ವರ) ಏಕತ್ವ, ಅತ್ರಿ-ಅನಸೂಯೆಯರ ತಪಸ್ಸು ಹಾಗೂ ದತ್ತಾತ್ರೇಯ, ದೂರ್ವಾಸ ಮತ್ತು ಚಂದ್ರರ ಅವತಾರದ ಕಥೆ.",
+      "english": "Form of Dakshinamurthy and silent teaching to the Sanakadis; oneness of the Trimurti (Brahma, Vishnu, Maheshwara); penance of Atri and Anasuya; and the birth of Dattatreya, Durvasa, and Chandra.",
+      "characters": [
+        "Brahma",
+        "Vishnu"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Srimadbhagavata Saptaha- 24/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 4 (Canto 4)",
+      "kannada": "ಧ್ರುವ ಚರಿತ್ರೆಯ ಆರಂಭ: ಉತ್ತಾನಪಾದ ಮಹಾರಾಜ, ಸುನೀತಿ ಮತ್ತು ಸುರುಚಿ, ಸುರುಚಿಯ ಕಟುವಚನಗಳಿಂದ ನೊಂದ ಬಾಲಕ ಧ್ರುವ, ತಾಯಿ ಸುನೀತಿಯ ಮಾರ್ಗದರ್ಶನ, ನಾರದ ಮುನಿಗಳ ಭೇಟಿ, 'ಓಂ ನಮೋ ಭಗವತೇ ವಾಸುದೇವಾಯ' ಮಂತ್ರೋಪದೇಶ ಮತ್ತು ಧ್ಯಾನ ರೂಪದ ವರ್ಣನೆ.",
+      "english": "Beginning of Dhruva Charitra: King Uttanapada, Suniti and Suruchi; young Dhruva hurt by Suruchi's harsh words; Suniti's guidance; meeting Sage Narada; initiation into the mantra Om Namo Bhagavate Vasudevaya; and description of the Lord's meditative form.",
+      "characters": [
+        "Narada",
+        "Dhruva"
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Srimadbhagavata Saptaha- 25/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 4 (Canto 4)",
+      "kannada": "ಮಧುವನದಲ್ಲಿ ಧ್ರುವನ ಘೋರ ತಪಸ್ಸು, ಭಗವಂತನ ಪ್ರತ್ಯಕ್ಷ ದರ್ಶನ ಮತ್ತು ಧ್ರುವ ಸ್ತುತಿ, ಧ್ರುವಪದದ (ಧ್ರುವ ನಕ್ಷತ್ರ) ಪ್ರಾಪ್ತಿ, ಅರಮನೆಗೆ ಮರಳಿ ರಾಜ್ಯಭಾರ, ಯಕ್ಷರೊಂದಿಗೆ ಯುದ್ಧ ಮತ್ತು ಸ್ವಾಯಂಭುವ ಮನುವಿನ ಉಪದೇಶದಿಂದ ಶಾಂತಿ.",
+      "english": "Dhruva's intense penance in Madhuvana; Lord Vishnu's darshan and Dhruva's hymn; attainment of the Dhruva-pada (Pole Star); return to the kingdom and rule; battle with the Yakshas; and pacification by Swayambhuva Manu's counsel.",
+      "characters": [
+        "Vishnu",
+        "Dhruva"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Srimadbhagavata Saptaha- 26/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 4 (Canto 4)",
+      "kannada": "ವೇನ ಮಹಾರಾಜನ ದುರಾಡಳಿತ ಮತ್ತು ಅಂತ್ಯ, ವೇನನ ಶರೀರದಿಂದ ಪೃಥು ಮಹಾರಾಜ ಮತ್ತು ಅರ್ಚಿಯ ಅವತಾರ, ಪೃಥು ಚಕ್ರವರ್ತಿಯ ಪಟ್ಟಾಭಿಷೇಕ, ಭೂದೇವಿಯನ್ನು ಗೋರೂಪದಲ್ಲಿ ದೋಹನ ಮಾಡಿ ಪ್ರಜೆಗಳ ಪೋಷಣೆ, ಹಾಗೂ ಇಂದ್ರನು ಅಶ್ವಮೇಧ ಯಾಗದ ಕುದುರೆಯನ್ನು ಕದ್ದ ಪ್ರಸಂಗ.",
+      "english": "Misrule and end of King Vena; manifestation of King Prithu and Archi from Vena's body; coronation of Prithu; milking Mother Earth in the form of a cow to sustain the citizens; and Indra stealing the horse of Prithu's Ashwamedha yajna.",
+      "characters": [
+        "Indra"
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Srimadbhagavata Saptaha- 27/167",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 4 (Canto 4)",
+      "kannada": "ಪೃಥು ಚಕ್ರವರ್ತಿಗೆ ಭಗವಂತನ ಮತ್ತು ಸನಕಾದಿ ಮುನಿಗಳ ಆತ್ಮಜ್ಞಾನ ಉಪದೇಶ (ಬುದ್ಧಿ ಸರೋವರದ ದೃಷ್ಟಾಂತ), ಪೃಥು-ಅರ್ಚಿಯರ ಪರಮಪದ ಪ್ರಾಪ್ತಿ, ಹಾಗೂ ಪ್ರಾಚೀನಬರ್ಹಿಗೆ ನಾರದ ಮುನಿಗಳು ಹೇಳಿದ ಪುರಂಜನೋಪಾಖ್ಯಾನ (ನವದ್ವಾರದ ದೇಹ ಮತ್ತು ಜೀವಾತ್ಮನ ರೂಪಕ ಕಥೆ).",
+      "english": "Spiritual teachings on Atmajnana to King Prithu by the Lord and the Sanakadi sages (lake of intellect analogy); Prithu and Archi attaining liberation; and Narada narrating the allegory of Puranjana to King Prachinabarhi (symbolism of the nine-gated body and the soul).",
+      "characters": [
+        "Narada"
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Day - 28/167 Srimadbhagavata",
+      "url": "",
+      "canto": "(ಪರಿಶೀಲಿಸಬೇಕು)",
+      "kannada": "(ಈ ವಿಡಿಯೋದ ಸಬ್‌ಟೈಟಲ್/ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ YouTube ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ — ಲೈವ್ ಸ್ಟ್ರೀಮ್ ವಿಡಿಯೋ).",
+      "english": "(Captions/transcript unavailable on YouTube — live stream recording; date: 20 Feb 2020.)",
+      "characters": []
+    },
+    {
+      "id": 29,
+      "title": "Day - 29/167 Srimadbhagavata ( Part-5 )",
+      "url": "",
+      "canto": "(ಪರಿಶೀಲಿಸಬೇಕು)",
+      "kannada": "(ಈ ವಿಡಿಯೋದ ಸಬ್‌ಟೈಟಲ್/ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ YouTube ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ — ಲೈವ್ ಸ್ಟ್ರೀಮ್ ವಿಡಿಯೋ).",
+      "english": "(Captions/transcript unavailable on YouTube — live stream recording; date: 22 Feb 2020.)",
+      "characters": []
+    },
+    {
+      "id": 30,
+      "title": "Day - 30/167 Srimadbhagavata ( Part-5 )",
+      "url": "",
+      "canto": "(ಪರಿಶೀಲಿಸಬೇಕು)",
+      "kannada": "(ಈ ವಿಡಿಯೋದ ಸಬ್‌ಟೈಟಲ್/ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ YouTube ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ — ಲೈವ್ ಸ್ಟ್ರೀಮ್ ವಿಡಿಯೋ).",
+      "english": "(Captions/transcript unavailable on YouTube — live stream recording; date: 23 Feb 2020.)",
+      "characters": []
+    },
+    {
+      "id": 31,
+      "title": "Day - 31/167 Srimadbhagavata ( Part-5 )",
+      "url": "",
+      "canto": "(ಪರಿಶೀಲಿಸಬೇಕು)",
+      "kannada": "(ಈ ವಿಡಿಯೋದ ಸಬ್‌ಟೈಟಲ್/ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ YouTube ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ — ಲೈವ್ ಸ್ಟ್ರೀಮ್ ವಿಡಿಯೋ; ದಿನಾಂಕ: 24 Feb 2020).",
+      "english": "(Captions/transcript unavailable on YouTube — live stream recording; date: 24 Feb 2020; manual check needed.)",
+      "characters": []
+    },
+    {
+      "id": 32,
+      "title": "Day - 32/167 Srimadbhagavata ( Part-5 )",
+      "url": "",
+      "canto": "(ಪರಿಶೀಲಿಸಬೇಕು)",
+      "kannada": "(ಈ ವಿಡಿಯೋದ ಸಬ್‌ಟೈಟಲ್/ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ YouTube ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ — ಲೈವ್ ಸ್ಟ್ರೀಮ್ ವಿಡಿಯೋ; ದಿನಾಂಕ: 25 Feb 2020).",
+      "english": "(Captions/transcript unavailable on YouTube — live stream recording; date: 25 Feb 2020; manual check needed.)",
+      "characters": []
+    },
+    {
+      "id": 33,
+      "title": "Day - 33/167 Srimadbhagavata ( Part-5 )",
+      "url": "",
+      "canto": "(ಪರಿಶೀಲಿಸಬೇಕು)",
+      "kannada": "(ಈ ವಿಡಿಯೋದ ಸಬ್‌ಟೈಟಲ್/ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ YouTube ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ — ಲೈವ್ ಸ್ಟ್ರೀಮ್ ವಿಡಿಯೋ; ದಿನಾಂಕ: 26 Feb 2020).",
+      "english": "(Captions/transcript unavailable on YouTube — live stream recording; date: 26 Feb 2020; manual check needed.)",
+      "characters": []
+    },
+    {
+      "id": 34,
+      "title": "Day - 34/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 6 (Canto 6)",
+      "kannada": "ಆರನೆಯ ಸ್ಕಂಧದ ಪೀಠಿಕೆ, ಪ್ರಾಯಶ್ಚಿತ್ತ ಮತ್ತು ಕರ್ಮ ವಿಚಾರ, ಹಾಗೂ ಅಜಾಮಿಳನ ಕಥೆಯ ಆರಂಭ (ಜಡಭರತ ಮತ್ತು ಸೂಕ್ಷ್ಮ ಶರೀರದ ಉಲ್ಲೇಖಗಳೊಂದಿಗೆ).",
+      "english": "Introduction to Canto 6, atonement (Prayashchitta) and karma, and the beginning of the Ajamila story (with references to Jadabharata and the subtle body).",
+      "characters": []
+    },
+    {
+      "id": 35,
+      "title": "Day - 35/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 6 (Canto 6)",
+      "kannada": "ಅಜಾಮಿಳ ಉಪಾಖ್ಯಾನ: ಯಮದೂತರು ಮತ್ತು ವಿಷ್ಣುದೂತರ ಸಂವಾದ, ಭಗವನ್ನಾಮ ಸಂಕೀರ್ತನೆಯ ಮಹಿಮೆ, ಕೃಚ್ಛ್ರ-ಚಾಂದ್ರಾಯಣ ವ್ರತಗಳು, ಅಜಾಮಿಳನ ವೈರಾಗ್ಯ ಮತ್ತು ಗಂಗಾ ತೀರದಲ್ಲಿ ದೇಹತ್ಯಾಗ.",
+      "english": "Ajamila episode: dialogue between the Yamadutas and Vishnudutas, greatness of chanting the Lord's name (Namasankirtana), Krichchhra and Chandrayana vows, Ajamila's renunciation, and leaving his body at the Ganga.",
+      "characters": [
+        "Vishnu"
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Day - 36/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 6 (Canto 6)",
+      "kannada": "ದಕ್ಷ ಪ್ರಜಾಪತಿಯ ಸಂತತಿ ವಿಸ್ತಾರ, ನಾರದರ ಉಪದೇಶ, ದೇವಗುರು ಬೃಹಸ್ಪತಿಗಳಿಗೆ ಇಂದ್ರನಿಂದ ಅವಮಾನ, ಮತ್ತು ವಿಶ್ವರೂಪರನ್ನು ದೇವತೆಗಳ ಪುರೋಹಿತರಾಗಿ ನೇಮಿಸಿದ ಪ್ರಸಂಗ.",
+      "english": "Expansion of Daksha Prajapati's lineage, Narada's teachings, Indra insulting Brihaspati, and appointing Vishwarupa as the priest of the Devas.",
+      "characters": [
+        "Narada",
+        "Indra"
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Day - 37/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 6 (Canto 6)",
+      "kannada": "ನಾರಾಯಣ ಕವಚ, ವಿಶ್ವರೂಪರ ವಧೆ, ವೃತ್ರಾಸುರನ ಉತ್ಪತ್ತಿ, ದಧೀಚಿ ಮಹರ್ಷಿಗಳ ಅಸ್ಥಿ ದಾನ ಮತ್ತು ವಜ್ರಾಯುಧದ ನಿರ್ಮಾಣ.",
+      "english": "Narayana Kavacha, slaying of Vishwarupa, origin of Vritrasura, Sage Dadhichi's sacrifice of his bones, and the creation of the Vajrayudha (thunderbolt).",
+      "characters": [
+        "Vishnu",
+        "Vritrasura"
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Day - 38/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 6 (Canto 6)",
+      "kannada": "ಇಂದ್ರ-ವೃತ್ರಾಸುರರ ಯುದ್ಧ ಮತ್ತು ವೃತ್ರನ ಪರಮಭಕ್ತಿ ಸ್ತುತಿ, ನಹುಷನ ಪತನ (ಸರ್ಪ ಶಾಪ), ಹಾಗೂ ಚಿತ್ರಕೇತು ಮಹಾರಾಜನ ಕಥೆ (ಮಗನ ಜನನ, ದುರ್ಮರಣ ಮತ್ತು ಅಂಗಿರಸ-ನಾರದರ ಉಪದೇಶ).",
+      "english": "Battle between Indra and Vritrasura and Vritra's devotional prayers, the fall of Nahusha (cursed to be a serpent), and the story of King Chitraketu (birth and tragic death of his son, and the counsel of Angirasa and Narada).",
+      "characters": [
+        "Narada",
+        "Indra",
+        "Vritrasura"
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Day - 39/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 6 (Canto 6)",
+      "kannada": "ಯಮದೂತರು ಮತ್ತು ಯಮಧರ್ಮರಾಜನ ಸಂವಾದ (ಭಾಗವತ ಧರ್ಮ), ಹಾಗೂ ದಕ್ಷನ ಹತ್ತು ಸಾವಿರ ಮಕ್ಕಳಿಗೆ (ಹರ್ಯಶ್ವರು, ಶಬಲಾಶ್ವರು) ನಾರದರ ವೈರಾಗ್ಯ ಉಪದೇಶ ಮತ್ತು ದಕ್ಷ-ನಾರದರ ವಾಗ್ವಾದ.",
+      "english": "Dialogue between the Yamadutas and Yama on Bhagavata Dharma; Narada's teachings on renunciation to Daksha's sons (Haryashvas and Shabalashvas); and the dispute between Daksha and Narada.",
+      "characters": [
+        "Narada",
+        "Yudhishthira"
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Day - 40/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 6 (Canto 6)",
+      "kannada": "ಆರನೆಯ ಸ್ಕಂಧದ ಸಮಾಪ್ತಿ: ದಿತಿಯ ಪುಂಸವನ ವ್ರತ, ಇಂದ್ರನಿಂದ ಗರ್ಭದಲ್ಲಿನ ಶಿಶು 49 ಮರುತ್‌ಗಣಗಳಾಗಿ ವಿಭಜನೆ, ಮತ್ತು ಭಗವಂತನ ಲೀಲೆಯ ಸ್ಮರಣೆಯೊಂದಿಗೆ ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Conclusion of Canto 6: Diti's Pumsavana vow, Indra dividing the child in her womb into the 49 Maruts, and closing reflections on the Lord's divine play.",
+      "characters": [
+        "Indra"
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Day - 41/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 7 (Canto 7)",
+      "kannada": "ಏಳನೆಯ ಸ್ಕಂಧದ ಆರಂಭ: ಪರೀಕ್ಷಿತನ ಪ್ರಶ್ನೆ (ಭಗವಂತನಲ್ಲಿ ಸಮದರ್ಶನ, ದ್ವೇಷಭಕ್ತಿ/ವೈರಭಕ್ತಿ), ಧರ್ಮರಾಜನ ರಾಜಸೂಯ ಯಾಗದಲ್ಲಿ ನಾರದರ ಉಪದೇಶ, ಹಾಗೂ ಹಿರಣ್ಯಾಕ್ಷ-ಹಿರಣ್ಯಕಶಿಪುಗಳ ಪೂರ್ವಜನ್ಮದ (ಜಯ-ವಿಜಯರ) ಕಥೆ.",
+      "english": "Beginning of Canto 7: Parikshit's question on the Lord's impartiality and dvesha-bhakti (devotion through enmity); Narada's counsel to Yudhishthira during the Rajasuya yajna; and the previous birth of Hiranyaksha and Hiranyakashipu (Jaya and Vijaya).",
+      "characters": [
+        "Parikshit",
+        "Narada",
+        "Yudhishthira",
+        "Hiranyakashipu"
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Day - 42/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 7 (Canto 7)",
+      "kannada": "ವರಾಹ ಅವತಾರದಿಂದ ಹಿರಣ್ಯಾಕ್ಷನ ವಧೆ, ಹಿರಣ್ಯಕಶಿಪುವಿನ ಪ್ರತೀಕಾರದ ಸಂಕಲ್ಪ, ಆತ್ಮನ ಸ್ವರೂಪದ ಕುರಿತು ಹಿರಣ್ಯಕಶಿಪು ತನ್ನ ಬಂಧುಗಳಿಗೆ ನೀಡಿದ ಉಪದೇಶ ಮತ್ತು ಕಠೋರ ತಪಸ್ಸಿನ ಆರಂಭ.",
+      "english": "Varaha Avatara slaying Hiranyaksha; Hiranyakashipu's vow of vengeance; his philosophical consolation to his grieving family on the nature of the Atman; and the start of his severe penance.",
+      "characters": [
+        "Hiranyakashipu"
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Day - 43/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 7 (Canto 7)",
+      "kannada": "ಹಿರಣ್ಯಕಶಿಪುವಿಗೆ ಬ್ರಹ್ಮನಿಂದ ವರಪ್ರಾಪ್ತಿ, ಪ್ರಹ್ಲಾದನ ಬಾಲ್ಯ ಮತ್ತು ವಿಷ್ಣುಭಕ್ತಿ, ಗುರುಕುಲದಲ್ಲಿ ಶಂಡಾಮರ್ಕರ ಶಿಕ್ಷಣ, ಹಾಗೂ ಹಿರಣ್ಯಕಶಿಪು-ಪ್ರಹ್ಲಾದರ ಸಂವಾದದಲ್ಲಿ ಭಕ್ತಿ ಮಾರ್ಗದ ಮಹತ್ವ.",
+      "english": "Brahma granting boons to Hiranyakashipu; Prahlada's childhood and devotion to Vishnu; his schooling under Shanda and Amarka; and the dialogue between Hiranyakashipu and Prahlada on the path of Bhakti.",
+      "characters": [
+        "Brahma",
+        "Vishnu",
+        "Prahlada",
+        "Hiranyakashipu"
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Day - 44/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 7 (Canto 7)",
+      "kannada": "ಪ್ರಹ್ಲಾದನು ತನ್ನ ಸಹಪಾಠಿಗಳಿಗೆ ನೀಡಿದ ಉಪದೇಶ: ಕಯಾದುವನ್ನು ಇಂದ್ರನು ಅಪಹರಿಸಿದಾಗ ನಾರದರು ಆಶ್ರಮದಲ್ಲಿ ನೀಡಿದ ಗರ್ಭೋಪದೇಶ, ದೇಹದ ಷಡ್‌ಭಾವ ವಿಕಾರಗಳು, ಆತ್ಮನ ಲಕ್ಷಣಗಳು ಹಾಗೂ ಗೋವಿಂದನಲ್ಲಿ ಏಕಾಂತ ಭಕ್ತಿಯ ಮಹತ್ವ.",
+      "english": "Prahlada teaching his classmates: how Narada protected Kayadhu from Indra and taught her in the hermitage while Prahlada was in the womb; the six modifications of the body; traits of the Atman; and single-pointed devotion to Govinda.",
+      "characters": [
+        "Krishna",
+        "Narada",
+        "Indra",
+        "Prahlada"
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Day - 45/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 7 (Canto 7)",
+      "kannada": "ಗೋವಿಂದ ನಾಮದ ಅರ್ಥ, ಹಿರಣ್ಯಕಶಿಪುವಿನ ಕೋಪ ಮತ್ತು ಪ್ರಹ್ಲಾದನ ಮೇಲೆ ನಾನಾ ರೀತಿಯ ಶಿಕ್ಷೆಗಳು, ಕಂಬದಿಂದ ಶ್ರೀ ನರಸಿಂಹನ ಪ್ರಕಟಣೆ ಹಾಗೂ ಹಿರಣ್ಯಕಶಿಪುವಿನ ವಧೆಯ ಪ್ರಸಂಗ.",
+      "english": "Meaning of the name Govinda; Hiranyakashipu's fury and various tortures inflicted on Prahlada; Lord Narasimha emerging from the pillar; and the slaying of Hiranyakashipu.",
+      "characters": [
+        "Krishna",
+        "Prahlada",
+        "Hiranyakashipu",
+        "Narasimha"
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Day - 46/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 7 (Canto 7)",
+      "kannada": "ಪ್ರಹ್ಲಾದನ ನರಸಿಂಹ ಸ್ತೋತ್ರ (ದ್ವಾದಶ ಗುಣಯುಕ್ತ ವಿಪ್ರನಿಗಿಂತ ಭಗವದರ್ಪಿತ ಮನಸ್ಸುಳ್ಳ ಶ್ವಪಚ ಶ್ರೇಷ್ಠ), ನರಸಿಂಹ ಶಾಂತವಾಗುವುದು, ನಿಷ್ಕಾಮ ಭಕ್ತಿಯ ವರಪ್ರಾರ್ಥನೆ, ಹಾಗೂ ಬ್ರಹ್ಮನಿಗೆ ನರಸಿಂಹನ ಎಚ್ಚರಿಕೆ.",
+      "english": "Prahlada's hymn to Narasimha (a devoted shvapacha is superior to a learned Brahmin lacking devotion); pacifying Narasimha; asking for selfless devotion instead of worldly boons; and Narasimha cautioning Brahma against reckless boons.",
+      "characters": [
+        "Brahma",
+        "Prahlada",
+        "Narasimha"
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Day - 47/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 7 (Canto 7)",
+      "kannada": "ಏಳನೆಯ ಸ್ಕಂಧದ ಸಮಾಪ್ತಿ: ಧರ್ಮರಾಜನಿಗೆ ನಾರದರು ಹೇಳಿದ ವರ್ಣಾಶ್ರಮ ಧರ್ಮಗಳು, ಸದಾಚಾರ ಮತ್ತು ಜೀವನ ಕ್ರಮ (ಉಂಛಶಿಲಾವೃತ್ತಿ ಇತ್ಯಾದಿ), ಹಾಗೂ ಪ್ರಹ್ಲಾದ-ನರಸಿಂಹ ಸ್ಮರಣೆಯೊಂದಿಗೆ ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Conclusion of Canto 7: Narada explaining Varnashrama Dharma, righteous conduct, and lifestyles (including Unchhashila-vritti) to Yudhishthira; closing reflections on Prahlada and Narasimha.",
+      "characters": [
+        "Narada",
+        "Yudhishthira",
+        "Prahlada",
+        "Narasimha"
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Day - 48/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 8 (Canto 8)",
+      "kannada": "ಎಂಟನೆಯ ಸ್ಕಂಧದ ಆರಂಭ: ಮನ್ವಂತರಗಳ ವಿವರಣೆ (ಸ್ವಾಯಂಭುವ ಮನು ಮತ್ತು ಯಜ್ಞಾವತಾರ, ತಾಮಸ ಮನ್ವಂತರ), ತ್ರಿಕೂಟ ಪರ್ವತದ ಸರೋವರದಲ್ಲಿ ಗಜೇಂದ್ರನ ಕಾಲನ್ನು ಮೊಸಳೆ ಹಿಡಿದ ಪ್ರಸಂಗ ಮತ್ತು ಗಜೇಂದ್ರನು ಭಗವಂತನನ್ನು ಶರಣು ಹೊಂದುವುದು.",
+      "english": "Beginning of Canto 8: overview of the Manvantaras (Swayambhuva Manu and Yajna Avatara, Tamasa Manvantara); the crocodile seizing Gajendra's leg in the lake at Trikuta mountain; and Gajendra surrendering to the Lord.",
+      "characters": [
+        "Gajendra"
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Day - 49/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 8 (Canto 8)",
+      "kannada": "ಗಜೇಂದ್ರ ಮೋಕ್ಷ (ಹರಿ ಅವತಾರ, ಹೂಹೂ ಗಂಧರ್ವ ಮತ್ತು ಇಂದ್ರದ್ಯುಮ್ನ ರಾಜನ ಪೂರ್ವಜನ್ಮದ ಕಥೆಗಳು), ದೂರ್ವಾಸರ ಶಾಪದಿಂದ ಇಂದ್ರನ ಸಂಪತ್ತು ನಷ್ಟ, ಹಾಗೂ ಕ್ಷೀರಸಾಗರ ಮಥನ, ಕೂರ್ಮಾವತಾರ ಮತ್ತು ಹಾಲಾಹಲ ವಿಷದ ಉತ್ಪತ್ತಿ.",
+      "english": "Gajendra Moksha (Hari Avatara, past lives of Huhu the Gandharva and King Indradyumna); Durvasa's curse causing Indra to lose his wealth; churning of the ocean of milk (Samudra Manthana), Kurma Avatara, and the emergence of Halahala poison.",
+      "characters": [
+        "Indra",
+        "Gajendra"
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Day - 50/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 8 (Canto 8)",
+      "kannada": "ಶಿವನಿಂದ ಹಾಲಾಹಲ ವಿಷಪಾನ, ಚತುರ್ದಶ ರತ್ನಗಳ ಉತ್ಪತ್ತಿ (ಕಾಮಧೇನು, ಕೌಸ್ತುಭ, ಲಕ್ಷ್ಮೀ, ಧನ್ವಂತರಿ ಇತ್ಯಾದಿ), ಮೋಹಿನಿ ಅವತಾರ, ಅಮೃತ ವಿತರಣೆ, ರಾಹು-ಕೇತು ಪ್ರಸಂಗ ಮತ್ತು ಶಿವನಿಗೆ ಮೋಹಿನಿಯ ದರ್ಶನ.",
+      "english": "Lord Shiva consuming the Halahala poison; emergence of the 14 treasures (Kamadhenu, Kaustubha, Lakshmi, Dhanvantari, etc.); Mohini Avatara; distribution of Amrita (nectar), Rahu-Ketu episode, and Mohini appearing before Shiva.",
+      "characters": [
+        "Shiva"
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Day - 51/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 8 (Canto 8)",
+      "kannada": "ಸಪ್ತ ಸಮುದ್ರಗಳು ಮತ್ತು ಸಮುದ್ರ ಮಥನದ ಯೋಗಿಕ/ತಾತ್ವಿಕ ಅರ್ಥ (ಷಟ್‌ಚಕ್ರಗಳು), ವಾಮನ ಅವತಾರದ ಪೀಠಿಕೆ: ಬಲಿ ಚಕ್ರವರ್ತಿಯ ವಿಶ್ವಜಿತ್ ಯಾಗ ಮತ್ತು ಸ್ವರ್ಗ ಜಯ, ಅದಿತಿಯ ಪಯೋವ್ರತ, ವಾಮನ ಅವತಾರದ ಪ್ರಕಟಣೆ ಹಾಗೂ ಉಪನಯನ ಸಂಸ್ಕಾರ.",
+      "english": "Yogic and philosophical meaning of the seven oceans and churning (Shatchakras); lead-up to Vamana Avatara: Bali's Vishwajit yajna and conquest of heaven; Aditi's Payovrata; birth and Upanayana (sacred thread ceremony) of Vamana.",
+      "characters": [
+        "Bali",
+        "Vamana"
+      ]
+    },
+    {
+      "id": 52,
+      "title": "(Video 52 not found in search)",
+      "url": "",
+      "canto": "(ಪರಿಶೀಲಿಸಬೇಕು)",
+      "kannada": "(ಈ ವಿಡಿಯೋ YouTube ಹುಡುಕಾಟದಲ್ಲಿ ಲಭ್ಯವಾಗಲಿಲ್ಲ; 27 Feb 2024 ರ ಲೈವ್ ಪ್ರವಚನವಾಗಿರಬಹುದು — Excel ನಲ್ಲಿ ಕೈಯಿಂದ ಪರಿಶೀಲಿಸಿ).",
+      "english": "(Not found in YouTube search — likely the 27 Feb 2024 lecture between Day 51 and Day 53; manual check needed.)",
+      "characters": []
+    },
+    {
+      "id": 53,
+      "title": "Day - 53/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 8 (Canto 8)",
+      "kannada": "ವಾಮನ ಮತ್ತು ಶುಕ್ರಾಚಾರ್ಯರ ಸಂವಾದ (ಶುಕ್ರ ನೀತಿ ಮತ್ತು ಸತ್ಯದ ಮಹತ್ವ), ಬಲಿ ಚಕ್ರವರ್ತಿಯ ಸತ್ಯಸಂಧತೆ, ಶುಕ್ರಾಚಾರ್ಯರ ಶಾಪ, ವಾಮನನಿಗೆ ತ್ರಿವಿಕ್ರಮ/ವಿಶ್ವರೂಪ ದರ್ಶನ, ಗಂಗಾವತರಣದ ಹಿನ್ನೆಲೆ ಹಾಗೂ ಮೂರನೆಯ ಹೆಜ್ಜೆಗಾಗಿ ಬಲಿ ತನ್ನ ತಲೆಯನ್ನೇ ಒಡ್ಡುವುದು.",
+      "english": "Dialogue between Vamana and Shukracharya (Shukra Niti vs. truthfulness); Bali's steadfastness to truth; Shukracharya's curse; Vamana expanding into Trivikrama/Vishwarupa; origin of the Ganga from Vishnu's feet; and Bali offering his own head for the third step.",
+      "characters": [
+        "Shukacharya",
+        "Vishnu",
+        "Bali",
+        "Vamana"
+      ]
+    },
+    {
+      "id": 54,
+      "title": "Day - 54/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 8 (Canto 8) (ಪರಿಶೀಲಿಸಬೇಕು)",
+      "kannada": "(ಈ ವಿಡಿಯೋದ ಸಬ್‌ಟೈಟಲ್/ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ YouTube ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ — ಲೈವ್ ಸ್ಟ್ರೀಮ್ ವಿಡಿಯೋ; ದಿನಾಂಕ: 29 Feb 2024).",
+      "english": "(Captions/transcript unavailable on YouTube — live stream recording; date: 29 Feb 2024; manual check needed.)",
+      "characters": []
+    },
+    {
+      "id": 55,
+      "title": "Day - 55/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 9 (Canto 9)",
+      "kannada": "ನವಮ ಸ್ಕಂಧದ (ಒಂಬತ್ತನೆಯ ಸ್ಕಂಧ) ಆರಂಭ: ಸೂರ್ಯವಂಶದ ಪರಿಚಯ, ನಭಾಗನ ಮಗ ನಾಭಾಗನ ಕಥೆ ಮತ್ತು ಅಣ್ಣಂದಿರು ಆಸ್ತಿ ಪಾಲು ಮಾಡುವಾಗ ವಯಸ್ಸಾದ ತಂದೆಯನ್ನೇ ನಾಭಾಗನ ಪಾಲಿಗೆ ನೀಡಿದ ಪ್ರಸಂಗ.",
+      "english": "Beginning of Canto 9: introduction to the Solar Dynasty (Suryavamsha); story of Nabhaga (son of Nabhaga), and his elder brothers dividing the estate while giving their aging father as Nabhaga's share.",
+      "characters": []
+    },
+    {
+      "id": 56,
+      "title": "Day - 56/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 9 (Canto 9)",
+      "kannada": "ನಾಭಾಗನ ಪ್ರಾಮಾಣಿಕತೆ, ಅಂಬರೀಶ ಮಹಾರಾಜನ ಚರಿತ್ರೆಯ ಆರಂಭ, ಹಾಗೂ ದೇಹದ ಎಲ್ಲಾ ಇಂದ್ರಿಯಗಳನ್ನೂ ಭಗವಂತನ ಸೇವೆಯಲ್ಲಿ ತೊಡಗಿಸುವ ನವವಿಧ/ಸಾತ್ವಿಕ ಭಕ್ತಿಯ (ಮುಕುಂದಲಿಂಗಾಲಯ ದರ್ಶನ ಇತ್ಯಾದಿ) ವಿವರಣೆ.",
+      "english": "Nabhaga's honesty; beginning of King Ambarisha's story; and engaging all senses in devotion to the Lord (Mukunda-lingalaya-darshana, hearing, touching, smelling Tulasi, etc.).",
+      "characters": [
+        "Indra",
+        "Rama"
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Day - 57/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 9 (Canto 9)",
+      "kannada": "ಅಂಬರೀಶನ ಭಕ್ತಿನಿಷ್ಠೆ, ದುರ್ವಾಸ ಮುನಿಗಳ ಆಗಮನ ಮತ್ತು ಕೋಪದಿಂದ ಕೃತ್ಯಾ ಪ್ರಯೋಗ, ಸುದರ್ಶನ ಚಕ್ರದಿಂದ ಕೃತ್ಯೆಯ ನಾಶ ಮತ್ತು ದುರ್ವಾಸರಿಗೆ ಸುದರ್ಶನದ ಬೆನ್ನಟ್ಟುವಿಕೆ, ಹಾಗೂ ಅಂಬರೀಶನು ದುರ್ವಾಸರ ಒಳಿತಿಗಾಗಿ ಸುದರ್ಶನ ಸ್ತುತಿ ಮಾಡುವುದು.",
+      "english": "Ambarisha's steadfast devotion; Sage Durvasa's arrival and unleashing the Kritya demon; Sudarshana Chakra destroying Kritya and chasing Durvasa; and Ambarisha praying to Sudarshana for Durvasa's safety.",
+      "characters": []
+    },
+    {
+      "id": 58,
+      "title": "Day - 58/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 9 (Canto 9)",
+      "kannada": "ಸುದರ್ಶನ ಚಕ್ರವು ದುರ್ವಾಸರನ್ನು ಕ್ಷಮಿಸುವುದು, ಅಂಬರೀಶನ ವಿನಯ, ಸೂರ್ಯವಂಶದ ಮುಂದಿನ ರಾಜರಾದ ದಿಲೀಪ ಮಹಾರಾಜನ ಕಥೆ, ನಂದಿನಿ ಧೇನುವಿನ ಸೇವೆ ಮತ್ತು ಭಗೀರಥನ ಜನನ.",
+      "english": "Sudarshana Chakra sparing Durvasa; Ambarisha's humility; story of King Dilipa in the Solar Dynasty; serving the divine cow Nandini; and the birth of Bhagiratha.",
+      "characters": [
+        "Nanda"
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Day - 59/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 9 (Canto 9)",
+      "kannada": "ನಂದಿನಿ ಧೇನು ದಿಲೀಪನನ್ನು ಪರೀಕ್ಷಿಸಿ ವರ ನೀಡಿದ ಪ್ರಸಂಗ, ಭಗೀರಥನ ಪ್ರಯತ್ನ, ಹಾಗೂ ಗಾಧಿ ಮಹಾರಾಜನ ಮಗಳು ಸತ್ಯವತಿಯನ್ನು ಋಚೀಕ ಮುನಿ ವಿವಾಹವಾಗಲು ಬಯಸಿದಾಗ ಗಾಧಿಯು ಕಪ್ಪು ಕಿವಿಯ ಸಾವಿರ ಬಿಳಿ ಕುದುರೆಗಳನ್ನು (ಶುಲ್ಕವಾಗಿ) ಕೇಳಿದ ಕಥೆ.",
+      "english": "Nandini testing Dilipa and granting his boon; Bhagiratha's lineage; and Sage Ruchika seeking to marry King Gadhi's daughter Satyavati, with Gadhi asking for 1,000 white horses each with one black ear as bride-price.",
+      "characters": [
+        "Nanda"
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Day - 60/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 9 (Canto 9)",
+      "kannada": "ಸತ್ಯವತಿ-ಋಚೀಕ ವಿವಾಹ, ವಸಿಷ್ಠ-ವಿಶ್ವಾಮಿತ್ರರ ಸಂಘರ್ಷ (ಕಾಮಧೇನು ಮತ್ತು ಬ್ರಹ್ಮದಂಡದ ಶಕ್ತಿ: 'ಬ್ರಹ್ಮತೇಜೋ ಬಲಂ ಬಲಂ'), ಹಾಗೂ ವಿಶ್ವಾಮಿತ್ರನು ಬ್ರಹ್ಮರ್ಷಿಯಾಗಲು ಹಿಮಾಲಯಕ್ಕೆ ತಪಸ್ಸಿಗೆ ತೆರಳುವುದು.",
+      "english": "Marriage of Satyavati and Ruchika; conflict between Vasishtha and Vishwamitra (Kamadhenu and the power of the Brahmadanda: spiritual power over martial might); and Vishwamitra heading to the Himalayas for penance to become a Brahmarshi.",
+      "characters": [
+        "Brahma"
+      ]
+    },
+    {
+      "id": 61,
+      "title": "Day - 61/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 9 (Canto 9)",
+      "kannada": "ನವಮ ಸ್ಕಂಧದ ಸಮಾಪ್ತಿ: ಸೂರ್ಯವಂಶ ಮತ್ತು ಚಂದ್ರವಂಶದ ಉಳಿದ ಪ್ರಸಂಗಗಳು, ಶ್ರೀ ಕೃಷ್ಣಾವತಾರಕ್ಕೆ ಪೂರ್ವರಂಗ ನಿರ್ಮಾಣ (ದಶಮ ಸ್ಕಂಧದ ಪೀಠಿಕೆ) ಹಾಗೂ ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Conclusion of Canto 9: remaining episodes of the Solar and Lunar dynasties, setting the stage for Lord Krishna's incarnation (lead-in to Canto 10), and closing of the week's series.",
+      "characters": [
+        "Krishna"
+      ]
+    },
+    {
+      "id": 62,
+      "title": "Day - 62/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ದಶಮ ಸ್ಕಂಧದ ಆರಂಭ: ವಸುದೇವ-ದೇವಕಿ ವಿವಾಹ, ಆಕಾಶವಾಣಿ, ಕಂಸನ ಬದಲಾವಣೆ, ದೇವಕಿಯ ಆರು ಮಕ್ಕಳ ಜನನ ಹಾಗೂ ಕಂಸನ ಬಳಿಗೆ ನಾರದ ಮುನಿಗಳ ಆಗಮನ.",
+      "english": "Beginning of Canto 10: marriage of Vasudeva and Devaki, the celestial voice (Akashavani), birth of Devaki's first six children, and Sage Narada visiting Kamsa.",
+      "characters": [
+        "Krishna",
+        "Narada",
+        "Kamsa",
+        "Devaki"
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Day - 63/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಭಾಗವತದ ಜೊತೆಗೆ ಹರಿವಂಶ ಮತ್ತು ವಿಷ್ಣುಪುರಾಣಗಳ ಸಮನ್ವಯ (ವೈಷ್ಣವ ಪ್ರಸ್ಥಾನತ್ರಯ), ದೇವಕಿಯ ಗರ್ಭದಲ್ಲಿ ಭಗವಂತನ ಪ್ರವೇಶ, ಹಾಗೂ ಬ್ರಹ್ಮಾದಿ ದೇವತೆಗಳಿಂದ ಗರ್ಭಸ್ತುತಿ (ಅಶ್ವತ್ಥ ವೃಕ್ಷ ಮತ್ತು ವೇದಾಂತ ವಿಚಾರ).",
+      "english": "Harmonizing Bhagavatam with Harivamsha and Vishnu Purana (Vaishnava Prasthanatraya); the Lord entering Devaki's womb; and Garbha Stuti (prayers by Brahma and the Devas, referencing the Ashwattha tree and Vedanta).",
+      "characters": [
+        "Brahma",
+        "Vishnu",
+        "Devaki"
+      ]
+    },
+    {
+      "id": 64,
+      "title": "Day - 64/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ದೇವತೆಗಳ ಗರ್ಭಸ್ತುತಿಯ ಮುಂದುವರಿದ ಭಾಗ (ಸಂಸಾರ ವೃಕ್ಷದ ತಾತ್ವಿಕ ಅರ್ಥ), ಹಾಗೂ ಮಧ್ಯರಾತ್ರಿ ಗಾಡಾಂಧಕಾರದಲ್ಲಿ ಕಾರಾಗೃಹದಲ್ಲಿ ಶ್ರೀಕೃಷ್ಣನ ಚತುರ್ಭುಜ ರೂಪದ ಆವಿರ್ಭಾವ.",
+      "english": "Continuation of Garbha Stuti (philosophical meaning of the tree of Samsara); and the midnight appearance of Lord Krishna in His four-armed form inside the prison.",
+      "characters": [
+        "Krishna"
+      ]
+    },
+    {
+      "id": 65,
+      "title": "Day - 65/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ವಸುದೇವ-ದೇವಕಿಯರ ಸ್ತುತಿ, ಗೋಕುಲಕ್ಕೆ ಮಗುವನ್ನು ಸಾಗಿಸುವ ಪ್ರಸಂಗ, ಮಥುರೆಯಲ್ಲಿ ನಂದಗೋಪನೊಂದಿಗೆ ವಸುದೇವನ ಭೇಟಿ ಹಾಗೂ ಗೋಕುಲದಲ್ಲಿನ ಉತ್ಪಾತಗಳ ಸೂಚನೆ.",
+      "english": "Prayers of Vasudeva and Devaki; carrying the newborn to Gokula; Vasudeva meeting Nanda in Mathura and warning him about omens in Gokula.",
+      "characters": [
+        "Krishna",
+        "Nanda",
+        "Devaki"
+      ]
+    },
+    {
+      "id": 66,
+      "title": "Day - 66/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಗೋಕುಲದಲ್ಲಿ ಕೃಷ್ಣನ ಬಾಲ್ಯಲೀಲೆಗಳು: ಪೂತನಾ ವಧೆ, ಮಣ್ಣು ತಿಂದ ಪ್ರಸಂಗ ಮತ್ತು ಯಶೋದೆಗೆ ಬಾಯಿಯಲ್ಲಿ ಎರಡನೆಯ ವಿಶ್ವರೂಪ ದರ್ಶನ (ಆಚಾರ್ಯ ಶಂಕರರ ಗೋವಿಂದಾಷ್ಟಕದ ಉಲ್ಲೇಖ).",
+      "english": "Krishna's childhood pastimes in Gokula: slaying of Putana, the mud-eating episode, and showing Yashoda the universe inside His mouth (referencing Shankaracharya's Govindashtakam).",
+      "characters": [
+        "Krishna",
+        "Yashoda"
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Day - 67/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಕೃಷ್ಣನ ಬಾಲ್ಯಲೀಲೆಗಳು, ನಾರದರ ಶಾಪದಿಂದ ಅರ್ಜುನ ವೃಕ್ಷಗಳಾಗಿದ್ದ ನಳಕೂಬರ-ಮಣಿಗ್ರೀವರ ಉದ್ಧಾರ (ಯಮಳಾರ್ಜುನ ಭಂಜನ) ಹಾಗೂ ಸತ್ಸಂಗದ ಮಹಿಮೆ.",
+      "english": "Krishna's childhood pastimes, liberation of Nalakubara and Manigriva from the twin Arjuna trees (Yamalarjuna Bhanjana), and the greatness of Satsang.",
+      "characters": [
+        "Krishna",
+        "Narada",
+        "Arjuna"
+      ]
+    },
+    {
+      "id": 68,
+      "title": "Day - 68/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಯಮಳಾರ್ಜುನ ಭಂಜನದ ಸಮೀಕ್ಷೆ, ವತ್ಸಾಸುರ-ಬಕಾಸುರ ವಧೆಯ ಪೀಠಿಕೆ, ಹಾಗೂ ದಶಮ ಸ್ಕಂಧದ ಪೂರ್ವಾರ್ಧದ (ಮೊದಲ 10 ಅಧ್ಯಾಯಗಳ) ಸಾರದೊಂದಿಗೆ ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Review of Yamalarjuna Bhanjana, lead-in to Vatsasura and Bakasura episodes, and closing summary of the first 10 chapters of Canto 10.",
+      "characters": []
+    },
+    {
+      "id": 69,
+      "title": "Day - 69/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಬ್ರಹ್ಮನಿಂದ ವತ್ಸಾಪಹಾರ (ಕರುಗಳ ಮತ್ತು ಗೋಪಾಲಕರ ಅಪಹರಣ), ಹಾಗೂ ಕೃಷ್ಣನು ತಾನೇ ಕರುಗಳು ಮತ್ತು ಗೋಪಾಲಕರ ರೂಪವನ್ನು ಧರಿಸಿ ಒಂದು ವರ್ಷ ಗೋಕುಲದಲ್ಲಿ ಲೀಲೆ ನಡೆಸಿದ ಪ್ರಸಂಗ.",
+      "english": "Vatsapahara (Lord Brahma stealing the calves and cowherd boys); and Krishna multiplying Himself as all the calves and boys for a year in Gokula.",
+      "characters": [
+        "Krishna",
+        "Brahma"
+      ]
+    },
+    {
+      "id": 70,
+      "title": "Day - 70/167 Srimadbhagavata",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಅಘಾಸುರ ವಧೆಯ ಉಲ್ಲೇಖ ಮತ್ತು ವತ್ಸಾಪಹಾರದ ಮುಂದುವರಿಕೆ, ಹಾಗೂ ಕಾಳಿಯ ಮಡುವಿನ ಪ್ರಸಂಗ: ಯಮುನಾ ತೀರದ ಕದಂಬ ವೃಕ್ಷವನ್ನೇರಿ ಕೃಷ್ಣನು ಕಾಳಿಯ ಮಡುವಿಗೆ ಧುಮುಕಲು ಸಿದ್ಧನಾಗುವುದು.",
+      "english": "Reference to Aghasura and continuation of Vatsapahara; lead-up to Kaliya Mardana: Krishna climbing the Kadamba tree on the bank of the Yamuna, ready to leap into Kaliya's lake.",
+      "characters": [
+        "Krishna",
+        "Kaliya"
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Day - 71/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=LPzpaFGOGoc",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಕಾಳಿಂಗ ಮರ್ದನ ಪ್ರಸಂಗ: ಯಮುನೆಯ ಕಾಳಿಯ ಮಡುವಿಗೆ ಕೃಷ್ಣ ಧುಮುಕಿ ಕಾಳಿಂಗನನ್ನು ದಮನ ಮಾಡುವುದು, ಹಾಗೂ ಕಾಡಗಿಚ್ಚನ್ನು (ದಾವಾಗ್ನಿ) ಪಾನ ಮಾಡಿ ಗೋಪಾಲಕರನ್ನು ಮತ್ತು ಗೋವುಗಳನ್ನು ರಕ್ಷಿಸಿದ ಲೀಲೆ.",
+      "english": "Kaliya Mardana: Krishna leaping into the Kaliya lake in the Yamuna and subduing the serpent Kaliya, followed by swallowing the forest fire (Davagni) to protect the cowherd boys and cows.",
+      "characters": [
+        "Krishna",
+        "Kaliya"
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Day - 72/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=I7oAM02n1Go",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ವರ್ಷ ಋತು ಮತ್ತು ಶರದೃತುಗಳ ಕಾವ್ಯಾತ್ಮಕ ಹಾಗೂ ವೇದಾಂತಪರ ವರ್ಣನೆ, ಗೋಪಕನ್ಯೆಯರ ಕಾತ್ಯಾಯನಿ ವ್ರತದ ಆರಂಭ ಮತ್ತು ಯಮುನಾ ತೀರದಲ್ಲಿ ವಸ್ತ್ರಾಪಹಾರ ಪ್ರಸಂಗದ ಪೀಠಿಕೆ.",
+      "english": "Poetic and Vedantic description of the rainy (Varsha) and autumn (Sharad) seasons; beginning of the Gopis' Katyayani vow (vrata); and lead-in to the Vastrapahara episode on the banks of the Yamuna.",
+      "characters": [
+        "Gopis"
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Day - 73/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=gNVNwNwiMYE",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಗೋಪಿ ವಸ್ತ್ರಾಪಹಾರ ಪ್ರಸಂಗದ ತಾತ್ವಿಕ ಅರ್ಥ (ನದಿಯಲ್ಲಿ ವಿವಸ್ತ್ರರಾಗಿ ಸ್ನಾನ ಮಾಡಬಾರದೆಂಬ ಧರ್ಮಸೂಕ್ಷ್ಮ), ಕೃಷ್ಣನು ವೃಕ್ಷಗಳ ಪರೋಪಕಾರ ಗುಣವನ್ನು (ಪರಿಸರ ಕಾಳಜಿ) ಗೆಳೆಯರಿಗೆ ವಿವರಿಸುವುದು, ಹಾಗೂ ಆಂಗಿರಸ ಸತ್ರಯಾಗದಲ್ಲಿ ಯಜ್ಞಪತ್ನಿಯರ ಬಳಿ ಆಹಾರ ಕೇಳಲು ಗೋಪಾಲಕರನ್ನು ಕಳುಹಿಸುವುದು.",
+      "english": "Philosophical meaning of Vastrapahara (the dharma rule against bathing naked in rivers); Krishna praising the selfless nature of trees to his friends; and sending the cowherd boys to ask the wives of the sages performing the Angirasa Satra Yajna for food.",
+      "characters": [
+        "Krishna",
+        "Gopis"
+      ]
+    },
+    {
+      "id": 74,
+      "title": "Day - 74/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=2V2fzRM0Ipk",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಆಂಗಿರಸ ಸತ್ರಯಾಗದಲ್ಲಿ ಯಜ್ಞಪತ್ನಿಯರಿಗೆ ಕೃಷ್ಣನ ಅನುಗ್ರಹ, ಗಡ್ಡಲಿಕಾ ಪ್ರವಾಹ ನ್ಯಾಯದ (ಕುರುಡು ಅನುಕರಣೆ) ಮೂಲಕ ಕರ್ಮದ ಉದ್ದೇಶ ತಿಳಿದು ಮಾಡಬೇಕೆಂಬ ಉಪದೇಶ, ಹಾಗೂ ಗೋವರ್ಧನ ಪೂಜೆಯ ಪೀಠಿಕೆ.",
+      "english": "Krishna blessing the Yajnapatnis (wives of the Vedic priests); teaching through the Gaddalika Pravaha Nyaya (blind imitation) that rituals should be done with understanding; and introduction to Govardhana Puja.",
+      "characters": [
+        "Krishna"
+      ]
+    },
+    {
+      "id": 75,
+      "title": "Day - 75/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=7QR99sck1aQ",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಗೋವರ್ಧನೋದ್ಧಾರ ಪ್ರಸಂಗ: ಇಂದ್ರಯಾಗವನ್ನು ನಿಲ್ಲಿಸಿ ಗೋವರ್ಧನ ಪೂಜೆ, ಇಂದ್ರನ ಕೋಪದ ಮಳೆಯಿಂದ ವ್ರಜಜನರ ರಕ್ಷಣೆ, ಹಾಗೂ ಇಂದ್ರನು ಕೃಷ್ಣನ ಬಳಿಗೆ ಬರುವ ಪೀಠಿಕೆ.",
+      "english": "Govardhanoddhara: stopping the Indra sacrifice in favor of Govardhana Puja, protecting Vraja from Indra's torrential rains, and lead-in to Indra approaching Krishna.",
+      "characters": [
+        "Krishna",
+        "Indra"
+      ]
+    },
+    {
+      "id": 76,
+      "title": "Day - 76/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=U222-X1YnV4",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಗೋವರ್ಧನೋದ್ಧಾರದ ವೇದಾಂತಾರ್ಥ (ಗೋವರ್ಧನ = ಜ್ಞಾನಗಿರಿ), ಇಂದ್ರನ ಶರಣಾಗತಿ ಮತ್ತು ಸ್ತುತಿ, ಗೋವಿಂದ ಪಟ್ಟಾಭಿಷೇಕ (ಐರಾವತದ ಮೂಲಕ ಅಭಿಷೇಕ), 'ಗೋವಿಂದ' ನಾಮದ ದಶಾವತಾರಪರ ಹಾಗೂ ವೇದಾಂತಪರ ಅರ್ಥ, ಮತ್ತು ರಾಸಪಂಚಾಧ್ಯಾಯಿಯ ಪೀಠಿಕೆ.",
+      "english": "Vedantic meaning of Govardhana (mountain of knowledge); Indra's surrender and hymn; Govinda Pattabhisheka (consecration via Airavata); meanings of Govinda across the Dashavatara and Vedanta; and introduction to Rasa Panchadhyayi.",
+      "characters": [
+        "Krishna",
+        "Indra"
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Day - 77/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=8chXmQvguDg",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ದಶಮ ಸ್ಕಂಧದ 28ನೇ ಅಧ್ಯಾಯದ ಉಲ್ಲೇಖದೊಂದಿಗೆ ರಾಸಪಂಚಾಧ್ಯಾಯಿಯ ಪೀಠಿಕೆ, ಕೃಷ್ಣನ ವೇಣುನಾದ (ಕೊಳಲಿನ ನಾದ), ಗೋಪಿಕೆಯರ ಪಾಪ-ಪುಣ್ಯ ಕ್ಷಯ ಹಾಗೂ ವೇದಾಂತದ ಹಿನ್ನೆಲೆ.",
+      "english": "Reference to Chapter 28 of Canto 10; introduction to Rasa Panchadhyayi; Krishna's flute music (Venunada); and the dissolution of the Gopis' papa-punya karma in the light of Vedanta.",
+      "characters": [
+        "Krishna",
+        "Gopis"
+      ]
+    },
+    {
+      "id": 78,
+      "title": "Day - 78/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=NNen5TjNxkM",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಗೋಪಿಕೆಯರಿಗೆ ಕೊಳಲಿನ ನಾದವು ಉಂಟುಮಾಡಿದ ಆಕರ್ಷಣೆ (ಗೋಪರಿಗೆ ಅದೇ ಭಾವ ಉಂಟಾಗದಿರುವುದಕ್ಕೆ ಕಾರಣ), ರಾಸಕ್ರೀಡೆಯ ಪ್ರಸಂಗ, ಹಾಗೂ ಗೋಪಿಕೆಯರ ವಿರಹದಲ್ಲಿ 'ಗೋಪಿಗೀತೆ'ಯ (ತವ ಕಥಾಮೃತಂ...) ಆರಂಭ.",
+      "english": "Why the flute's call moved the Gopis while not affecting their husbands in the same way; Rasa Leela; and the beginning of Gopi Geeta (Tava Kathamritam...) in separation.",
+      "characters": [
+        "Gopis"
+      ]
+    },
+    {
+      "id": 79,
+      "title": "Day - 79/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=WCBsrJRWr-U",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಗೋಪಿಗೀತೆಯ ಮುಂದುವರಿದ ಭಾಗ (ಕೃಷ್ಣನ ವಿರಹದಲ್ಲಿ ಗೋಪಿಕೆಯರ ಸ್ತುತಿ), ಹಾಗೂ ಪರಮಾತ್ಮನ/ಯೋಗೇಶ್ವರನಾದ ಕೃಷ್ಣನ ಲೀಲೆಗಳಿಗೆ ಸಾಮಾನ್ಯರ ಪಾಪ-ಪುಣ್ಯಗಳು ಅನ್ವಯಿಸುವುದಿಲ್ಲ ಎಂಬ ತಾತ್ವಿಕ ವಿವೇಚನೆ.",
+      "english": "Continuation of Gopi Geeta (the Gopis' prayers in separation from Krishna); and the philosophical explanation that the Lord (Yogeshwara) is beyond ordinary papa-punya karma and should not be imitated by mortals.",
+      "characters": [
+        "Krishna",
+        "Gopis"
+      ]
+    },
+    {
+      "id": 80,
+      "title": "Day - 80/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=Kp-FaNUnAPs",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ರಾಸಕ್ರೀಡೆಯ ತಾತ್ವಿಕ ವಿಮರ್ಶೆ (ಈಶ್ವರನ ಲೀಲೆ ಮತ್ತು ಸಾಮಾನ್ಯ ಜೀವರ ಕರ್ಮಬಂಧನದ ವ್ಯತ್ಯಾಸ), ಹಾಗೂ ಗೋಪಿಕಾ ಯುಗಳ ಗೀತೆಯ ಪೀಠಿಕೆಯೊಂದಿಗೆ ಐದು ದಿನಗಳ ಚಿಂತನೆಯ ಮಂಗಳ.",
+      "english": "Philosophical review of Rasa Leela (the distinction between the Lord's divine play and ordinary souls' bondage), and lead-in to Yugala Geeta concluding the 5-day series.",
+      "characters": [
+        "Gopis"
+      ]
+    },
+    {
+      "id": 81,
+      "title": "Day - 81/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=Gb_ORcNl1jM",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ದಶಮ ಸ್ಕಂಧ ಪೂರ್ವಾರ್ಧ: ಗೋಪಿಕಾ ಯುಗಳ ಗೀತೆ, ಕಂಸನ ಆಜ್ಞೆಯಂತೆ ಅಕ್ರೂರನು ಗೋಕುಲಕ್ಕೆ ಆಗಮಿಸುವುದು, ಶ್ರೀಕೃಷ್ಣನ ಹೆಜ್ಜೆಗುರುತುಗಳಿಗೆ ನಮಸ್ಕರಿಸಿ ನಂದಗೋಪನ ಹಟ್ಟಿಯಲ್ಲಿ ಗೋವುಗಳ ಸೇವೆ ಮಾಡುತ್ತಿದ್ದ ಕೃಷ್ಣನನ್ನು ಕಂಡ ಪ್ರಸಂಗ.",
+      "english": "Canto 10 Purvardha: Yugala Geeta; Akrura sent by Kamsa arriving in Gokula, bowing to Krishna's footprints along the path, and beholding Krishna tending the cows at Nanda's enclosure.",
+      "characters": [
+        "Krishna",
+        "Kamsa",
+        "Nanda",
+        "Gopis",
+        "Akrura"
+      ]
+    },
+    {
+      "id": 82,
+      "title": "Day - 82/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=zZkuvy7ISn4",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಅಕ್ರೂರನ ಭಕ್ತಿಭಾವ, ಕೃಷ್ಣ-ಬಲರಾಮರೊಂದಿಗೆ ಮಥುರೆಗೆ ಪ್ರಯಾಣ, ಮಥುರಾ ಪ್ರವೇಶ, ಹಾಗೂ ಕಂಸನ ದಾಸಿ ತ್ರಿವಕ್ರ (ಕುಬ್ಜೆ) ಕೃಷ್ಣ-ಬಲರಾಮರಿಗೆ ಗಂಧ-ಚಂದನ ಲೇಪಿಸಿದ ಪ್ರಸಂಗ.",
+      "english": "Akrura's devotion; journey to Mathura with Krishna and Balarama; entering Mathura; and Trivakra (Kubja), Kamsa's hunchbacked maidservant, anointing Krishna and Balarama with sandalwood paste.",
+      "characters": [
+        "Krishna",
+        "Balarama",
+        "Kamsa",
+        "Akrura",
+        "Rama",
+        "Trivakra (Kubja)"
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Day - 83/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=BClWyDEbqkA",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಮಥುರೆಯಲ್ಲಿ ಕೃಷ್ಣ-ಬಲರಾಮರ ನಗರ ವೀಕ್ಷಣೆ, ಕಂಸನ ಧನುರ್ಯಾಗ ಮತ್ತು ರಂಗಮಂಚದ ಸಿದ್ಧತೆ, ಹಾಗೂ ಒಬ್ಬನೇ ಭಗವಂತನನ್ನು ಬೇರೆ ಬೇರೆ ಭಾವನೆಯಿಂದ (ಮಲ್ಲರು, ಸ್ತ್ರೀಯರು, ಗೋಪಾಲಕರು, ರಾಜರು, ಋಷಿಗಳು) ಕಂಡ ಪ್ರಸಂಗ.",
+      "english": "Krishna and Balarama touring Mathura and inspecting Kamsa's preparations for the wrestling arena; and how the same Lord was perceived differently by wrestlers, women, cowherds, kings, and sages (illustrated with Sri Rama's parallel).",
+      "characters": [
+        "Krishna",
+        "Balarama",
+        "Kamsa",
+        "Rama"
+      ]
+    },
+    {
+      "id": 84,
+      "title": "Day - 84/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=dECJ2v0QVWM",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಮಥುರೆಯಲ್ಲಿ ಕಂಸ ವಧೆ, ಹಾಗೂ ಮರಣಾನಂತರ ವೈರವನ್ನು ಮುಂದುವರಿಸದೆ ಕಂಸನಿಗೆ ಉತ್ತರಕ್ರಿಯೆ/ಸಂಸ್ಕಾರ ಮಾಡಿಸುವ ಕೃಷ್ಣನ ಕರ್ತವ್ಯಪ್ರಜ್ಞೆ ('ಮರಣಾಂತಾನಿ ವೈರಾಣಿ' — ರಾಮಾಯಣದ ರಾವಣ ಸಂಸ್ಕಾರದ ಹೋಲಿಕೆ).",
+      "english": "Slaying of Kamsa in Mathura; and Krishna instructing that Kamsa's final rites be performed without holding enmity after death (maranantani vairani, compared to Sri Rama's directive for Ravana).",
+      "characters": [
+        "Krishna",
+        "Kamsa",
+        "Rama"
+      ]
+    },
+    {
+      "id": 85,
+      "title": "Day - 85/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=Si6hH7o-T8g",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಕಂಸನ ಉತ್ತರಕ್ರಿಯೆಯ ವಿವರಣೆ, ಉಗ್ರಸೇನನಿಗೆ ಪಟ್ಟಾಭಿಷೇಕ, ಕೃಷ್ಣನ ಸಂದೇಶ ಹೊತ್ತು ಉದ್ಧವನ ಗೋಕುಲ ಆಗಮನ, ಹಾಗೂ ಕೃಷ್ಣನ ಬಾಲ್ಯಲೀಲೆಗಳನ್ನು ನೆನೆದು ಯಶೋದೆ ಉದ್ಧವನ ಬಳಿ ಮನಸ್ಸನ್ನು ಹಗುರ ಮಾಡಿಕೊಳ್ಳುವುದು.",
+      "english": "Further reflections on Kamsa's last rites; coronation of Ugrasena; Uddhava arriving in Gokula with Krishna's message; and Yashoda pouring out her heart to Uddhava remembering Krishna's childhood pastimes.",
+      "characters": [
+        "Krishna",
+        "Uddhava",
+        "Kamsa",
+        "Yashoda"
+      ]
+    },
+    {
+      "id": 86,
+      "title": "Day - 86/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=jCRyysYIOUU",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಗೋಕುಲದಲ್ಲಿ ಉದ್ಧವನ ವಾಸ್ತವ್ಯ, ಯಶೋದೆಯ ವಾತ್ಸಲ್ಯ, ಹಾಗೂ ಗೋಪಿಕೆಯರ ನಿಷ್ಕಳಂಕ ಪ್ರೇಮಭಕ್ತಿಯನ್ನು ಕಂಡು ಉದ್ಧವನು ವಿಸ್ಮಯಗೊಳ್ಳುವುದು (ಭಕ್ತಿಯ ಔಷಧೀಯ ಗುಣ).",
+      "english": "Uddhava's stay in Gokula; Yashoda's maternal love; and Uddhava marveling at the unalloyed, instinctive devotion of the Gopis (likened to a medicine that heals regardless of whether the patient knows its formula).",
+      "characters": [
+        "Uddhava",
+        "Yashoda",
+        "Gopis"
+      ]
+    },
+    {
+      "id": 87,
+      "title": "Day - 87/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=egtlWaosJ6k",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ದಶಮ ಸ್ಕಂಧ ಪೂರ್ವಾರ್ಧದ (ಮೊದಲ 49 ಅಧ್ಯಾಯಗಳ) ಸಮಾಪ್ತಿ: ಗೋಕುಲದಲ್ಲಿ ಕೆಲವು ತಿಂಗಳು ಇದ್ದ ಉದ್ಧವನು ಮಥುರೆಗೆ ಮರಳುವುದು, ಹಾಗೂ ಕಂಸನ ಪತ್ನಿಯರ (ಜರಾಸಂಧನ ಪುತ್ರಿಯರ) ಪ್ರತೀಕಾರದ ಪೀಠಿಕೆಯೊಂದಿಗೆ ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Conclusion of Canto 10 Purvardha (first 49 chapters): Uddhava returning to Mathura after staying several months in Gokula, and lead-in to Kamsa's widows approaching their father Jarasandha.",
+      "characters": [
+        "Uddhava",
+        "Kamsa",
+        "Jarasandha"
+      ]
+    },
+    {
+      "id": 88,
+      "title": "Day - 88/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=wwHK5CXRgRE",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ದಶಮ ಸ್ಕಂಧ ಉತ್ತರಾರ್ಧದ (ಅಧ್ಯಾಯ 50 ರಿಂದ) ಆರಂಭ: ಜರಾಸಂಧನ ಆಕ್ರಮಣ, ದ್ವಾರಕಾ ನಿರ್ಮಾಣ, ಹಾಗೂ ಕಾಲಯವನನನ್ನು ಗುಹೆಗೆ ಕರೆತಂದು ಮುಚುಕುಂದನ ದೃಷ್ಟಿಯಿಂದ ಭಸ್ಮ ಮಾಡಿಸಿದ ಕೃಷ್ಣನ ತಂತ್ರ.",
+      "english": "Beginning of Canto 10 Uttarardha (Chapter 50 onward): Jarasandha's invasions, creation of Dvaraka, and Krishna luring Kalayavana into the cave where he is reduced to ashes by the gaze of Muchukunda.",
+      "characters": [
+        "Krishna",
+        "Jarasandha",
+        "Muchukunda",
+        "Kalayavana"
+      ]
+    },
+    {
+      "id": 89,
+      "title": "Day - 89/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=IBDeDS0VWvY",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಮುಚುಕುಂದ ಮಹಾರಾಜನ ವೃತ್ತಾಂತ ಮತ್ತು ಸ್ತುತಿ, ಹಾಗೂ ಆನರ್ತ ದೇಶದ ರಾಜ ರೇವತನ ಮಗಳು ರೇವತಿಯೊಂದಿಗೆ ಬಲರಾಮನ ವಿವಾಹ ('ರೇವತಿ ರಮಣ').",
+      "english": "Account and prayers of King Muchukunda; and the marriage of Balarama to Revati, daughter of King Revata of Anarta (Revati Ramana).",
+      "characters": [
+        "Balarama",
+        "Rama",
+        "Muchukunda"
+      ]
+    },
+    {
+      "id": 90,
+      "title": "Day - 90/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=QFRaaxboy8A",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ರುಕ್ಮಿಣಿ ವಿವಾಹ ಪ್ರಸಂಗ: ರುಕ್ಮಿಣಿಯ ಪತ್ರ, ದೇವಾಲಯದಿಂದ ಹೊರಬಂದ ರುಕ್ಮಿಣಿಯನ್ನು ಕೃಷ್ಣನು ರಥದಲ್ಲಿ ಹತ್ತಿಸಿಕೊಂಡು ಅಪಹರಿಸಿದ (ರುಕ್ಮಿಣಿ ಹರಣ) ರೋಚಕ ಘಟ್ಟ.",
+      "english": "Rukmini Kalyana lead-in: Rukmini's letter, her exit from the temple, and Krishna swiftly carrying her away on His chariot (Rukmini Harana).",
+      "characters": [
+        "Krishna",
+        "Rukmini"
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Day - 91/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=1We6eQPXH-I",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ದಶಮ ಸ್ಕಂಧ ಉತ್ತರಾರ್ಧ: ಸ್ಯಮಂತಕ ಉಪಾಖ್ಯಾನದ ಆರಂಭ, ಸತ್ರಾಜಿತನಿಗೆ ಸೂರ್ಯನಿಂದ ಸ್ಯಮಂತಕ ಮಣಿ ಪ್ರಾಪ್ತಿ, ಕೃಷ್ಣನ ಮೇಲೆ ಬಂದ ಕಳಂಕ, ಹಾಗೂ ಸತ್ಯಭಾಮೆಯೊಂದಿಗೆ ಕೃಷ್ಣನ ವಿವಾಹ (ಮೂರನೆಯ ಪಟ್ಟಮಹಿಷಿ).",
+      "english": "Canto 10 Uttarardha: Beginning of the Syamantaka Mani episode; Satrajit receiving the jewel from Surya; the false accusation against Krishna; and Krishna's marriage to Satyabhama (His third chief queen).",
+      "characters": [
+        "Krishna",
+        "Satyabhama"
+      ]
+    },
+    {
+      "id": 92,
+      "title": "Day - 92/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=W3eovd4zb1k",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಸ್ಯಮಂತಕ ಉಪಾಖ್ಯಾನದ ಮುಂದುವರಿದ ಭಾಗ ಮತ್ತು ಫಲಶ್ರುತಿ: ಕೃಷ್ಣನಿಗೆ ಬಂದ ಅಪವಾದ ನಿವಾರಣೆ, ಹಾಗೂ ಭಾದ್ರಪದ ಚೌತಿ ಚಂದ್ರ ದರ್ಶನದ ದೋಷ ಪರಿಹಾರಕ್ಕಾಗಿ ಈ ಕಥೆಯನ್ನು ಕೇಳುವ/ಓದುವ ಮಹತ್ವ.",
+      "english": "Continuation and phalashruti of the Syamantaka Mani story: Krishna clearing His name; and the significance of hearing or reading this episode to remove the blemish of sighting the moon on Bhadrapada Chaturthi.",
+      "characters": [
+        "Krishna"
+      ]
+    },
+    {
+      "id": 93,
+      "title": "Day - 93/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=LyM63c2NXwA",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಶ್ರೀಕೃಷ್ಣನ ಅಷ್ಟಮಹಿಷಿಯರ ವಿವಾಹ ಮತ್ತು ನರಕಾಸುರ ವಧೆಯ ಬಳಿಕ 16,100 ಕನ್ಯೆಯರನ್ನು ವಿಧಿವತ್ತಾಗಿ ವಿವಾಹವಾಗಿ ದ್ವಾರಕೆಯಲ್ಲಿ ಗೌರವಯುತವಾಗಿ ವಸತಿ ಕಲ್ಪಿಸಿದ ಪ್ರಸಂಗ.",
+      "english": "Krishna's marriages to the Ashtamahishis (eight chief queens) and rescuing and formally marrying the 16,100 princesses held captive by Narakasura, housing each respectfully in Dvaraka.",
+      "characters": [
+        "Krishna"
+      ]
+    },
+    {
+      "id": 94,
+      "title": "Day - 94/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=zjVGNqF0IUI",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ನಾರದ ಮುನಿಗಳ ದ್ವಾರಕಾ ಭೇಟಿ (ಶ್ರೀಕೃಷ್ಣನ ಗೃಹಸ್ಥಾಶ್ರಮ ಲೀಲೆಯ ದರ್ಶನ), ಶ್ರೀಕೃಷ್ಣ ಕಲ್ಯಾಣ ಮತ್ತು ಶ್ಯಮಂತಕೋಪಾಖ್ಯಾನದ ಸಮೀಕ್ಷೆಯೊಂದಿಗೆ ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Sage Narada's visit to Dvaraka to witness Krishna's household life; and closing reflections on Krishna Kalyana and Syamantaka concluding the week's series.",
+      "characters": [
+        "Krishna",
+        "Narada"
+      ]
+    },
+    {
+      "id": 95,
+      "title": "Day - 95/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=5g-l-JECEZE",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ನಾರದರು ಕೃಷ್ಣನ 16,000 ಮನೆಗಳಲ್ಲಿ ಪರೀಕ್ಷೆ ನಡೆಸಿ ವಿಸ್ಮಯಗೊಳ್ಳುವುದು, ಹಾಗೂ ಇಕ್ಷ್ವಾಕು ವಂಶದ ನೃಗ ಮಹಾರಾಜನ ಕಥೆ (ಓತಿಕೇತನ ಜನ್ಮ, ಗೋದಾನ ಮತ್ತು ದಾನಪಾತ್ರರ ಲಕ್ಷಣಗಳು).",
+      "english": "Narada visiting Krishna's 16,000 households and witnessing His simultaneous presence; and the story of King Nriga of the Ikshvaku dynasty (reborn as a chameleon, godana, and qualities of a worthy recipient).",
+      "characters": [
+        "Krishna",
+        "Narada",
+        "Nriga"
+      ]
+    },
+    {
+      "id": 96,
+      "title": "Day - 96/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=d5ljKcOiAdY",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಪ್ರದ್ಯುಮ್ನನ ಚರಿತ್ರೆ (ಶಂಬರಾಸುರನ ಅಪಹರಣ ಮತ್ತು ಮೀನಿನ ಹೊಟ್ಟೆಯಿಂದ ಪ್ರಾಪ್ತಿ), ಅನಿರುದ್ಧ-ರೋಚನಾ ವಿವಾಹದ ಉಲ್ಲೇಖ, ಹಾಗೂ ಜರಾಸಂಧನ ಸೆರೆಯಲ್ಲಿದ್ದ ರಾಜರ ರಕ್ಷಣೆ vs. ರಾಜಸೂಯ ಯಾಗದ ಬಗ್ಗೆ ಬಲರಾಮ ಮತ್ತು ಉದ್ಧವರೊಂದಿಗೆ ಕೃಷ್ಣನ ಚರ್ಚೆ.",
+      "english": "Story of Pradyumna (abducted by Shambarasura and recovered from a fish), mention of Aniruddha-Rochana's marriage, and Krishna consulting Balarama and Uddhava on rescuing kings imprisoned by Jarasandha vs. attending the Rajasuya Yajna.",
+      "characters": [
+        "Krishna",
+        "Balarama",
+        "Uddhava",
+        "Jarasandha",
+        "Rama",
+        "Pradyumna"
+      ]
+    },
+    {
+      "id": 97,
+      "title": "Day - 97/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=WtFEthf_kXg",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಉದ್ಧವನ ಸಲಹೆ, ಜರಾಸಂಧ ವಧೆ, ಧರ್ಮರಾಜನ ರಾಜಸೂಯ ಯಾಗದಲ್ಲಿ ಸಹದೇವನಿಂದ ಕೃಷ್ಣನಿಗೆ ಅಗ್ರಪೂಜೆ, ಹಾಗೂ ಶಿಶುಪಾಲನ ವಿರೋಧ ಮತ್ತು ವಾಗ್ವಾದದ ಆರಂಭ.",
+      "english": "Uddhava's counsel; slaying of Jarasandha; Sahadeva offering the agrapuja (foremost honor) to Krishna at Yudhishthira's Rajasuya Yajna; and Shishupala objecting furiously.",
+      "characters": [
+        "Krishna",
+        "Uddhava",
+        "Yudhishthira",
+        "Jarasandha",
+        "Shishupala"
+      ]
+    },
+    {
+      "id": 98,
+      "title": "Day - 98/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=ad-EPvixqzE",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಶಿಶುಪಾಲ ವಧೆ, ನರಕಾಸುರ ವಧೆ (ನರಕ ಚತುರ್ದಶಿ ಮತ್ತು ದೀಪಾವಳಿಯ ಮಹತ್ವ), ಹಾಗೂ ಧರ್ಮರಾಜನ ರಾಜಸೂಯ ಯಾಗದ ಚಿಂತನೆಯೊಂದಿಗೆ ನಾಲ್ಕು ದಿನಗಳ ಸರಣಿಯ ಮಂಗಳ.",
+      "english": "Slaying of Shishupala; significance of Naraka Chaturdashi (Deepavali) and Narakasura's slaying; and closing reflections on the Rajasuya Yajna.",
+      "characters": [
+        "Yudhishthira",
+        "Shishupala"
+      ]
+    },
+    {
+      "id": 99,
+      "title": "Day - 99/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=D1c7rRLiUEE",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ರಾಜಸೂಯ ಯಾಗದ ನಂತರ ದುರ್ಯೋಧನನ ಅಸೂಯೆ, ಮಹಾಭಾರತ ಯುದ್ಧದ ಪ್ರಸಂಗ (ಮಹಾಭಾರತದ ಪೂರಕ ವಿವರಣೆ), ಗಾಂಧಾರಿಯ ಶಾಪವನ್ನು ಕೃಷ್ಣ ಮಂದಹಾಸದಿಂದ ಸ್ವೀಕರಿಸುವುದು, ಹಾಗೂ ಧರ್ಮರಾಜನ ಪಟ್ಟಾಭಿಷೇಕ.",
+      "english": "Duryodhana's envy after the Rajasuya Yajna; Mahabharata war context; Krishna calmly accepting Gandhari's curse on the Yadava lineage with a smile; and Yudhishthira's coronation.",
+      "characters": [
+        "Krishna",
+        "Yudhishthira",
+        "Gandhari",
+        "Duryodhana"
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Day - 100/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=adBrr5jq-fs",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಬಲರಾಮನ ತೀರ್ಥಯಾತ್ರೆ, ಕುಚೇಲ (ಸುದಾಮ) ಉಪಾಖ್ಯಾನದ ಆರಂಭ: ಕುಚೇಲನ ಬಡತನ, ಪತ್ನಿಯ ಪ್ರೇರಣೆಯಿಂದ ದ್ವಾರಕೆಗೆ ಕೃಷ್ಣನನ್ನು ಕಾಣಲು ಹೊರಡುವಾಗ 'ರಿಕ್ತಪಾಣಿ ನ ಸೇವೇತ' (ರಾಜ, ದೇವರು, ಗುರುವನ್ನು ಬರಿಗೈಯಲ್ಲಿ ಕಾಣಬಾರದು) ಎಂಬ ಧರ್ಮಸೂಕ್ಷ್ಮ.",
+      "english": "Balarama's pilgrimage; beginning of the Kuchela (Sudama) story: Kuchela's poverty, setting out to meet Krishna in Dvaraka at his wife's urging, and the maxim rikta-pani na seveta (never approach a king, deity, or guru empty-handed).",
+      "characters": [
+        "Krishna",
+        "Balarama",
+        "Kuchela (Sudama)",
+        "Rama"
+      ]
+    },
+    {
+      "id": 101,
+      "title": "Day - 101/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=QI7Iulw1K4s",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಕುಚೇಲನ ಭಕ್ತಿ ಮತ್ತು ದ್ವಾರಕಾ ಭೇಟಿ, ಸೂರ್ಯಗ್ರಹಣದ ಸಂದರ್ಭದಲ್ಲಿ ಕುರುಕ್ಷೇತ್ರದಲ್ಲಿ ಕೃಷ್ಣ-ಬಲರಾಮರ ಮತ್ತು ಬಂಧುಗಳ ಭೇಟಿ (ಕುಂತಿ-ವಸುದೇವ ಸಂವಾದ), ಹಾಗೂ ಗೋಪಿಕಾ ಸ್ತ್ರೀಯರು ಕೃಷ್ಣನನ್ನು ಕಂಡು ಆನಂದಿಸಿ ಸಮಾಧಾನ ಹೊಂದುವುದು.",
+      "english": "Kuchela's devotion and visit to Dvaraka; Krishna and Balarama meeting relatives at Kurukshetra during the solar eclipse (Kunti–Vasudeva dialogue); and the Gopis reuniting with Krishna and receiving His spiritual consolation.",
+      "characters": [
+        "Krishna",
+        "Balarama",
+        "Kunti",
+        "Nanda",
+        "Gopis",
+        "Kuchela (Sudama)",
+        "Rama"
+      ]
+    },
+    {
+      "id": 102,
+      "title": "Day - 102/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=dOV0KNwuOog",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಕುರುಕ್ಷೇತ್ರದಲ್ಲಿ ಗೋಪಿಕೆಯರ ಪ್ರೇಮಭಕ್ತಿ (55 ವರ್ಷಗಳ ನಂತರ ಕೃಷ್ಣನ ದರ್ಶನ), ಹಾಗೂ ವಸುದೇವ-ದೇವಕಿಯರಿಗೆ ಕಂಸನಿಂದ ಹತರಾದ ತಮ್ಮ ಆರು ಮಕ್ಕಳನ್ನು (ಬಲಿ ಚಕ್ರವರ್ತಿಯ ಬಳಿಯಿದ್ದವರನ್ನು) ಮತ್ತೆ ನೋಡುವ ಬಯಕೆ.",
+      "english": "The Gopis' joyous reunion with Krishna at Kurukshetra after 55 years; and Devaki longing to see her six elder sons slain by Kamsa (who were residing in Bali's realm).",
+      "characters": [
+        "Krishna",
+        "Kamsa",
+        "Devaki",
+        "Gopis",
+        "Bali"
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Day - 103/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=sKkYfIR06dw",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ಕೃಷ್ಣ-ಬಲರಾಮರು ಸುತಲ ಲೋಕಕ್ಕೆ ಹೋಗಿ ಬಲಿ ಚಕ್ರವರ್ತಿಯಿಂದ ಆರು ಮಕ್ಕಳನ್ನು ತಂದು ದೇವಕಿಗೆ ತೋರಿಸುವುದು, ಹಾಗೂ ವೃಕಾಸುರ (ಭಸ್ಮಾಸುರ) ವಧೆ ಮತ್ತು ಮೋಹಿನಿ ರೂಪದ ಮೂಲಕ ವಿಷ್ಣು ಪಾರಮ್ಯದ ವಿವರಣೆ.",
+      "english": "Krishna and Balarama visiting Bali in Sutala to bring Devaki's six sons back for her to see; and the slaying of Vrikasura (Bhasmasura) via Mohini, illustrating Vishnu's supremacy.",
+      "characters": [
+        "Krishna",
+        "Balarama",
+        "Vishnu",
+        "Devaki",
+        "Bali",
+        "Rama",
+        "Bhasmasura / Vrikasura"
+      ]
+    },
+    {
+      "id": 104,
+      "title": "Day - 104/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=_szimP6P2T8",
+      "canto": "ಸ್ಕಂಧ 10 (Canto 10)",
+      "kannada": "ದಶಮ ಸ್ಕಂಧದ (ಅಧ್ಯಾಯ 89–90) ಸಮಾಪ್ತಿ: ತ್ರಿಮೂರ್ತಿಗಳಲ್ಲಿ ಶ್ರೇಷ್ಠರಾರು ಎಂಬ ಪ್ರಶ್ನೆ (ಭೃಗು ಮಹರ್ಷಿ ಪ್ರಸಂಗದ ಹಿನ್ನೆಲೆ), ಸುಭದ್ರಾ ಪರಿಣಯದ ಉಲ್ಲೇಖ, ಹಾಗೂ ದ್ವಾರಕೆಯಲ್ಲಿ ಕೃಷ್ಣನ 16,108 ಪತ್ನಿಯರು ಮತ್ತು ಯಾದವ ಕುಲದ ವಿಸ್ತಾರ.",
+      "english": "Conclusion of Canto 10 (Chapters 89–90): who is supreme among the Trimurti; reference to Subhadra's marriage; and Krishna's household of 16,108 queens and the vast Yadava lineage in Dvaraka.",
+      "characters": [
+        "Krishna"
+      ]
+    },
+    {
+      "id": 105,
+      "title": "(Video 105 not found in search)",
+      "url": "",
+      "canto": "ಸ್ಕಂಧ 10 / 11 (ಪರಿಶೀಲಿಸಬೇಕು)",
+      "kannada": "(ಈ ವಿಡಿಯೋ YouTube ಹುಡುಕಾಟದಲ್ಲಿ ಲಭ್ಯವಾಗಲಿಲ್ಲ — 28 Nov 2025 ಮತ್ತು 8 Dec 2025 ರ ನಡುವಿನ ಪ್ರವಚನ; Excel ನಲ್ಲಿ ಕೈಯಿಂದ ಪರಿಶೀಲಿಸಿ).",
+      "english": "(Not found in YouTube search — lecture between Day 104 and Day 106; manual check needed.)",
+      "characters": []
+    },
+    {
+      "id": 106,
+      "title": "Day - 106/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=QK_3IM-8cnY",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಏಕಾದಶ ಸ್ಕಂಧದ ಆರಂಭ: ವಸುದೇವನ ಮನೆಗೆ ನಾರದರ ಆಗಮನ, ನವಯೋಗೇಶ್ವರರ ಸಂವಾದ (ಜನಕ ಮಹಾರಾಜನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಹರಿ ಎಂಬ ಅವಧೂತನ ಉತ್ತರ) ಹಾಗೂ ಇಂದ್ರಿಯ ಧರ್ಮಗಳಿಂದ ಅತೀತವಾದ ಭಾಗವತೋತ್ತಮರ ಲಕ್ಷಣಗಳು.",
+      "english": "Beginning of Canto 11: Narada visiting Vasudeva's home; Nava Yogeshwara Samvada (the sage Hari answering King Janaka's questions); and the traits of supreme devotees who stay detached from sensory dualities.",
+      "characters": [
+        "Krishna",
+        "Narada",
+        "Indra",
+        "Janaka",
+        "Avadhuta"
+      ]
+    },
+    {
+      "id": 107,
+      "title": "Day - 107/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=zbHYnhLONaI",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಭಾಗವತ ಧರ್ಮದ ಲಕ್ಷಣಗಳು (ಹರಿಯ ಉತ್ತರ), ಹಾಗೂ ಮಾಯೆಯನ್ನು ದಾಟುವ ಉಪಾಯಗಳ ಕುರಿತು ಜನಕನ ಪ್ರಶ್ನೆಗೆ ಪ್ರಬುದ್ಧ ಅವಧೂತನ ಉತ್ತರ (ಕಾಯಿಕ, ವಾಚಿಕ, ಮಾನಸಿಕ ಅಹಿಂಸೆ ಸೇರಿದಂತೆ 13 ಮಜಲುಗಳು).",
+      "english": "Characteristics of Bhagavata Dharma (Hari's answer); and Prabuddha answering Janaka on how to transcend Maya (covering 13 steps, including physical, verbal, and mental Ahimsa).",
+      "characters": [
+        "Janaka",
+        "Avadhuta"
+      ]
+    },
+    {
+      "id": 108,
+      "title": "Day - 108/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=aqdgIJ_FIp8",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಪ್ರಬುದ್ಧ ಅವಧೂತನ ಮಾಯಾತೀತ ಮಜಲುಗಳ ಮುಂದುವರಿಕೆ (ಸುಖ-ದುಃಖ ಸಮತ್ವ), ಹಾಗೂ ಜನಕನ ಐದನೇ ಪ್ರಶ್ನೆ — ನಾರಾಯಣ, ಪರಮಾತ್ಮ, ಬ್ರಹ್ಮ ಎಂಬ ಹೆಸರುಗಳ ಮೂಲವಾದ ಪರಬ್ರಹ್ಮ ಸ್ವರೂಪದ ಬಗ್ಗೆ ಪಿಪ್ಪಲಾಯನ ಅವಧೂತನಿಗೆ ಪ್ರಶ್ನೆ.",
+      "english": "Continuation of Prabuddha's steps to transcend Maya (equanimity in pleasure and pain); and Janaka's fifth question to Sage Pippalayana on the nature of the Supreme Reality (Narayana, Paramatma, Brahman).",
+      "characters": [
+        "Brahma",
+        "Vishnu",
+        "Janaka",
+        "Avadhuta"
+      ]
+    },
+    {
+      "id": 109,
+      "title": "Day - 109/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=skmIuVOH0bc",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಪಿಪ್ಪಲಾಯನ ಅವಧೂತನ ಉತ್ತರ: ಪರಬ್ರಹ್ಮನ ಸ್ವರೂಪ ('ನೇತಿ ನೇತಿ' ನಿಷೇಧಾತ್ಮಕ ಬೋಧನೆ, ದೀಪದ ದೃಷ್ಟಾಂತ, ಸ್ಥೂಲ-ಸೂಕ್ಷ್ಮ-ಕಾರಣ ಶರೀರ, ಜೀವಕೋಟಿಗಳ 4 ವಿಧಗಳು), ಹಾಗೂ ಜನಕನ ಆರನೇ ಪ್ರಶ್ನೆಗೆ (ಕರ್ಮಯೋಗ) ಆವಿರ್ಹೋತ್ರನ ಉತ್ತರಾರಂಭ.",
+      "english": "Pippalayana's answer on Brahman (neti neti negation method, lamp analogy, gross/subtle/causal bodies, four classes of living beings); and Avirhotra beginning the answer to Janaka's sixth question on Karma Yoga.",
+      "characters": [
+        "Brahma",
+        "Janaka",
+        "Avadhuta"
+      ]
+    },
+    {
+      "id": 110,
+      "title": "Day - 110/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=SrajU6X34-Y",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಆವಿರ್ಹೋತ್ರ ಅವಧೂತನ ಕರ್ಮಯೋಗ ಉಪದೇಶ (ಕರ್ಮ, ಅಕರ್ಮ, ವಿಕರ್ಮ), ಹಾಗೂ ನಾರಾಯಣ ಋಷಿಯ ತಪಸ್ಸು ಮತ್ತು ಇಂದ್ರನು ಕಳುಹಿಸಿದ ಅಪ್ಸರೆಯರ ಪ್ರಸಂಗ (ಊರ್ವಶಿಯ ಸೃಷ್ಟಿ).",
+      "english": "Avirhotra's teaching on Karma Yoga (karma, akarma, vikarma); and the story of Sage Narayana's penance, Indra sending Apsaras, and the creation of Urvashi.",
+      "characters": [
+        "Vishnu",
+        "Indra",
+        "Avadhuta"
+      ]
+    },
+    {
+      "id": 111,
+      "title": "Day - 111/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=C_IxEPCioT0",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ನವಯೋಗೇಶ್ವರರ ಸಂವಾದದ ಸಮಾಪ್ತಿ (ಜನಕ ಮಹಾರಾಜನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಗಳು) ಮತ್ತು ನಾರದ ಮುನಿಗಳು ವಸುದೇವನಿಗೆ ಅದೇ ಆಧ್ಯಾತ್ಮ ವಿದ್ಯೆಯನ್ನು ಉಪದೇಶಿಸಿದ ಪ್ರಸಂಗ; ಏಳು ದಿನಗಳ ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Conclusion of the Nava Yogeshwara Samvada (answers to King Janaka's questions) and Narada imparting the same spiritual wisdom to Vasudeva; closing of the 7-day series.",
+      "characters": [
+        "Krishna",
+        "Narada",
+        "Janaka"
+      ]
+    },
+    {
+      "id": 112,
+      "title": "Day - 112/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=j2CBI00MEd0",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಯದುವಂಶದ ಮೇಲೆ ಋಷಿಗಳ ಶಾಪದ ಪುನಸ್ಮರಣೆ (ಸಾಂಬನ ಒನಕೆ ಪ್ರಸಂಗ), ದ್ವಾರಕೆಗೆ ಬ್ರಹ್ಮಾದಿ ದೇವತೆಗಳ ಆಗಮನ ಮತ್ತು ಶ್ರೀಕೃಷ್ಣನಿಗೆ ವೈಕುಂಠಕ್ಕೆ ಮರಳುವಂತೆ ಪ್ರಾರ್ಥನೆ, ಪ್ರಭಾಸ ಕ್ಷೇತ್ರಕ್ಕೆ ತೆರಳಲು ಕೃಷ್ಣನ ಸೂಚನೆ (ಚಂದ್ರನ ಕ್ಷಯರೋಗ ಮತ್ತು ದಾನದ ಮಹತ್ವ), ಹಾಗೂ ಉದ್ಧವನ ಪ್ರಾರ್ಥನೆ.",
+      "english": "Recap of the sages' curse on the Yadavas (Samba and the iron pestle); Brahma and the Devas visiting Dvaraka to invite Krishna back to Vaikuntha; Krishna advising the Yadavas to travel to Prabhasa (story of Chandra and value of charity); and Uddhava pleading to accompany Krishna.",
+      "characters": [
+        "Krishna",
+        "Brahma",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 113,
+      "title": "Day - 113/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=sj1G6m4VPHs",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವನ ಪ್ರಶ್ನೆಗೆ ಕೃಷ್ಣನ ಉತ್ತರ (ಯದುವಂಶದ ನಾಶವು ತನ್ನದೇ ಸಂಕಲ್ಪ), ಉದ್ಧವ ಗೀತೆಯ ಆರಂಭ, ಹಾಗೂ ಯದು ಮಹಾರಾಜ ಮತ್ತು ಅವಧೂತನ ಸಂವಾದದ ಪೀಠಿಕೆ.",
+      "english": "Krishna answering Uddhava (confirming the Yadava decline is His own divine will); beginning of the Uddhava Gita; and introduction to the dialogue between King Yadu and the Avadhuta.",
+      "characters": [
+        "Krishna",
+        "Uddhava",
+        "Avadhuta"
+      ]
+    },
+    {
+      "id": 114,
+      "title": "Day - 114/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=fbAUIhR6hoc",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಅವಧೂತನ 24 ಗುರುಗಳ ಉಪದೇಶದ ಆರಂಭ: ಪ್ರಕೃತಿಯಿಂದಲೇ ಆಧ್ಯಾತ್ಮಿಕ ಪಾಠಗಳನ್ನು ಕಲಿಯುವುದು — ಅಗ್ನಿಯಿಂದ ಕಲಿತ ಮೂರು ಗುಣಗಳು ಮತ್ತು ಚಂದ್ರನ ಪ್ರಸ್ತಾಪ.",
+      "english": "Beginning of the Avadhuta's 24 Gurus teaching: learning spiritual lessons from nature — the three lessons learned from Fire (Agni) and introduction to the Moon (Chandra).",
+      "characters": [
+        "Avadhuta"
+      ]
+    },
+    {
+      "id": 115,
+      "title": "Day - 115/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=sIewxg6ax3Y",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಅವಧೂತನ 24 ಗುರುಗಳ ಮುಂದುವರಿದ ಭಾಗ: ಸಿದ್ಧ-ಸಾಧಕ ಭೇದ, ಹೆಬ್ಬಾವಿನಿಂದ (ಅಜಗರ) ಕಲಿತ ಮೌನ ಮತ್ತು ತೂಷ್ಣೀಂಭಾವ, ಹಾಗೂ ಸಮುದ್ರದ (10ನೆಯ ಗುರು) ಪೀಠಿಕೆ.",
+      "english": "Continuation of the 24 Gurus: distinction between realized (siddha) and seeker (sadhaka); learning silence and stillness from the python (Ajagara); and introduction to the Ocean (Samudra) as the 10th guru.",
+      "characters": [
+        "Avadhuta"
+      ]
+    },
+    {
+      "id": 116,
+      "title": "Day - 116/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=3zvT7DlRwbU",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಅವಧೂತನ ಗುರುಗಳ ಮುಂದುವರಿದ ಭಾಗ: ಸಮುದ್ರದ ಗಾಂಭೀರ್ಯ (ಪ್ರಸನ್ನ-ಗಂಭೀರ), ಹಾಗೂ ಜೇನುನೊಣದಿಂದ (ಮಧುಕರ) ಕಲಿತ ಅಸಂಗ, ಯಾರಿಗೂ ಭಾರವಾಗದೆ ಭಿಕ್ಷೆ ಸ್ವೀಕರಿಸುವುದು ಮತ್ತು ವಿವಿಧ ಶಾಸ್ತ್ರಗಳಿಂದ ಸಾರ ಸಂಗ್ರಹಿಸುವ ಗುಣ.",
+      "english": "Continuation of the 24 Gurus: depth and serenity of the Ocean; and lessons from the honeybee (Madhukara)—accepting minimal alms without burdening any single household and gathering essence from multiple scriptures.",
+      "characters": [
+        "Avadhuta"
+      ]
+    },
+    {
+      "id": 117,
+      "title": "Day - 117/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=PsTBEWFC9ug",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಜೇನುನೊಣದ 3ನೆಯ ಪಾಠ (ಘ್ರಾಣೇಂದ್ರಿಯದ ಸಂಯಮ), ಹಾಗೂ ಕುಮಾರಿಯ ಕೈಯಲ್ಲಿದ್ದ ಬಳೆಗಳಿಂದ (ಕಂಕಣ) ಕಲಿತ ಏಕಾಂತದ ಮಹತ್ವ — ಹೆಚ್ಚು ಜನರಿದ್ದರೆ ಕಲಹ, ಇಬ್ಬರಿದ್ದರೆ ಹರಟೆ, ಒಬ್ಬನಿದ್ದರೆ ತಪಸ್ಸು.",
+      "english": "The honeybee's caution on controlling the sense of smell; and the lesson from the maiden's bangles (Kumari's Kankana) on solitude — many bring quarrels, two bring gossip, and solitude supports contemplation.",
+      "characters": []
+    },
+    {
+      "id": 118,
+      "title": "Day - 118/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=W9Bf73qHuXo",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಬಿಲ್ಲುಗಾರನಿಂದ (ಇಷುಕಾರ) ಕಲಿತ ಏಕಾಗ್ರತೆ, 24 ಗುರುಗಳ ಸಂವಾದದ ಸಮಾಪ್ತಿ (ಯದು ಮಹಾರಾಜನಿಗೆ ಅವಧೂತನ ಉಪದೇಶ ಪೂರ್ಣ), ಹಾಗೂ ಮಕರ ಸಂಕ್ರಮಣದ ಶುಭಾಶಯಗಳೊಂದಿಗೆ ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Concentration learned from the arrow-maker (Ishukara); conclusion of the Avadhuta's 24 Gurus discourse to King Yadu; and closing of the 7-day series with Makara Sankranti wishes.",
+      "characters": [
+        "Avadhuta"
+      ]
+    },
+    {
+      "id": 119,
+      "title": "Day - 119/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=POhffIu5HXg",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಕೃಷ್ಣ-ಉದ್ಧವ ಸಂವಾದ (ಉದ್ಧವ ಗೀತೆ): ಜಗತ್ತಿನ ಸತ್ಯಾಸತ್ಯತೆ (ಸ್ವಪ್ನ ದೃಷ್ಟಾಂತ), ನಿತ್ಯ-ನೈಮಿತ್ತಿಕ ಮತ್ತು ಕಾಮ್ಯ ಕರ್ಮಗಳ ವಿವೇಚನೆ, ಹಾಗೂ ಪಂಚಯಮಗಳು (ಅಹಿಂಸೆ, ಸತ್ಯ, ಅಸ್ತೇಯ, ಬ್ರಹ್ಮಚರ್ಯ, ಅಪರಿಗ್ರಹ) ಮತ್ತು ನಿಯಮಗಳಾದ ಶೌಚ ಹಾಗೂ ಸಂತೋಷದ ವಿವರಣೆ.",
+      "english": "Krishna–Uddhava dialogue (Uddhava Gita): illusion of the objective world (dream analogy); nitya/naimittika vs. kamya actions; and the five Yamas (Ahimsa, Satya, Asteya, Brahmacharya, Aparigraha) plus the Niyamas of Shaucha and Santosha.",
+      "characters": [
+        "Krishna",
+        "Brahma",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 120,
+      "title": "Day - 120/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=Md2XP6egKws",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಮುಮುಕ್ಷುವಿನ ಲಕ್ಷಣಗಳು, ಸಮದರ್ಶನ ('ಶುನೀ ಚೈವ ಶ್ವಪಾಕೇ ಚ ಪಂಡಿತಾಃ ಸಮದರ್ಶಿನಃ'), ಹಾಗೂ ದೇಹ-ಆತ್ಮ ಭೇದ ಚಿಂತನೆಯ ಪೀಠಿಕೆ.",
+      "english": "Uddhava Gita: traits of a seeker of liberation (mumukshu); equal vision (Samadarshana — seeing the same Consciousness in all beings); and lead-in to distinguishing the body from the Atman.",
+      "characters": [
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 121,
+      "title": "Day - 121/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=SLDsekKtrVE",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಸ್ಥೂಲ-ಸೂಕ್ಷ್ಮ ಶರೀರಗಳಿಗಿಂತ ವಿಲಕ್ಷಣನಾದ ಆತ್ಮ (ಕಟ್ಟಿಗೆ ಮತ್ತು ಅಗ್ನಿಯ ದೃಷ್ಟಾಂತ), ಆಧ್ಯಾಸಿಕ ಸಂಬಂಧ, ಗುರು-ಶಿಷ್ಯ ಸಂವಾದದ ಮೂಲಕ ಜ್ಞಾನಾಗ್ನಿ (ಅರಣಿ ಮಂಥನ ದೃಷ್ಟಾಂತ), ಹಾಗೂ ಮೀಮಾಂಸಕರ ಮತದ ಖಂಡನೆ (ಜಗತ್ತಿನ ಮತ್ತು ಸ್ವರ್ಗಸುಖದ ಅನಿತ್ಯತೆ).",
+      "english": "Uddhava Gita: the Atman distinct from gross and subtle bodies (fire-and-wood analogy); illusory superimposition (adhyasa); knowledge ignited by guru-disciple dialogue (arani churning analogy); and refuting the Mimamsaka view (impermanence of the world and heavenly pleasures).",
+      "characters": [
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 122,
+      "title": "Day - 122/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=6XN4JOtspI4",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಅಧರ್ಮ ಪ್ರವೃತ್ತಿಯ ಪರಿಣಾಮ ಮತ್ತು ಬ್ರಹ್ಮಲೋಕದವರೆಗಿನ ಭಯ, ಗುಣವೈಷಮ್ಯದಿಂದ ಕರ್ತೃತ್ವ-ಭೋಕ್ತೃತ್ವ, ನಿತ್ಯಬದ್ಧ-ನಿತ್ಯಮುಕ್ತರ ಕುರಿತು ಉದ್ಧವನ ಪ್ರಶ್ನೆ (ಹಾಲಿನ ಪಾತ್ರೆ ಮತ್ತು ಪ್ರತಿಬಿಂಬದ ದೃಷ್ಟಾಂತ), ಹಾಗೂ ಒಂದೇ ವೃಕ್ಷದಲ್ಲಿರುವ ಎರಡು ಪಕ್ಷಿಗಳ (ಜೀವಾತ್ಮ-ಪರಮಾತ್ಮ) ಉಪಮಾನ.",
+      "english": "Uddhava Gita: consequences of adharma and fear extending even to Brahmaloka; doership from the interplay of the Gunas; Uddhava's question on bound vs. liberated souls (milk-vessel and reflection analogies); and the two birds (Jivatma and Paramatma) on the same tree.",
+      "characters": [
+        "Brahma",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 123,
+      "title": "Day - 123/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=CCMbD5J-bAs",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಜೀವನ್ಮುಕ್ತನ ಲಕ್ಷಣಗಳು ('ದೇಹಸ್ಥೋಽಪಿ ನ ದೇಹಸ್ಥಃ', ಆಕಾಶ-ಸೂರ್ಯ-ವಾಯುವಿನ ದೃಷ್ಟಾಂತ, ಸದಾಶಿವ ಬ್ರಹ್ಮೇಂದ್ರ, ರಮಣ ಮಹರ್ಷಿ, ಚಂದ್ರಶೇಖರ ಭಾರತಿ ಸ್ವಾಮಿಗಳು ಮತ್ತು ಶ್ರೀಧರ ಸ್ವಾಮಿಗಳ ಉದಾಹರಣೆಗಳು), ಹಾಗೂ ಕೇವಲ ಶಬ್ದಪಾಂಡಿತ್ಯವು ಗೊಡ್ಡು ಹಸುವಿನಂತೆ ಎಂಬ ಉಪದೇಶ.",
+      "english": "Uddhava Gita: traits of a Jivanmukta (detached while in the body; space, sun, and wind analogies; examples of Sadashiva Brahmendra, Ramana Maharshi, Chandrashekhara Bharati, and Sridhara Swamiji); and mere bookish scholarship likened to a barren cow.",
+      "characters": [
+        "Brahma",
+        "Shiva",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 124,
+      "title": "Day - 124/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=F3sI8Vu2U20",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ನಿಜವಾದ ಆತ್ಮಜ್ಞಾನದ ಮಹತ್ವ, ಹಾಗೂ ನಾರದಾದಿ ಮುನಿಗಳು ಅಂಗೀಕರಿಸಿದ ಭಕ್ತಿಯ ಲಕ್ಷಣಗಳ ಆರಂಭ — ಭಗವಂತನ ಭಕ್ತನ 28 ಗುಣಗಳಲ್ಲಿ ಮೊದಲನೆಯದಾದ 'ಕೃಪಾಲು' (ದಯೆ) ಮತ್ತು ಎರಡನೆಯದಾದ 'ಅಕೃತದ್ರೋಹಃ ಸರ್ವದೇಹಿನಾಮ್'.",
+      "english": "Uddhava Gita: significance of true Self-knowledge; beginning of the 28 traits of a true devotee — compassion (kripalu) and non-enmity toward all living beings (akritadrohah sarvadehinam).",
+      "characters": [
+        "Narada",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 125,
+      "title": "Day - 125/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=bzmLE37Nvhw",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಭಕ್ತನ 28 ಗುಣಗಳ ಮುಂದುವರಿಕೆ (ತಿತಿಕ್ಷು, ಸತ್ಯಸಾರ, ಅನವದ್ಯಾತ್ಮ, ಸಮ, ಸರ್ವೋಪಕಾರಕ, ಕಾಮೈರಹತಧೀ, ದಾಂತ, ಮೃದು — 10 ಗುಣಗಳ ವಿವರಣೆ; ನಾಟಕ ಶಿರೋಮಣಿ ವರದರಾಜ್ ಅಯ್ಯಂಗಾರ್, ಮಲ್ಲಯ್ಯ ಶೆಟ್ಟರು ಮತ್ತು ನಾಲ್ವಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ ಕಾಲದ ದಾನದ ದೃಷ್ಟಾಂತಗಳು); ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Continuation of the devotee's 28 traits (1 to 10: forbearance, truthfulness, freedom from envy, equanimity, benevolence, desirelessness, self-control, gentleness — illustrated with real-life stories); closing of the week's series.",
+      "characters": [
+        "Krishna"
+      ]
+    },
+    {
+      "id": 126,
+      "title": "DAy - 126/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=fKQMynsEc4s",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಭಕ್ತನ 28 ಗುಣಗಳ ಮುಂದುವರಿಕೆ (22ನೆಯ ಗುಣ 'ಜಿತಷಡ್ಗುಣ' — ಹಸಿವು, ಬಾಯಾರಿಕೆ, ಶೋಕ, ಮೋಹ, ಮುಪ್ಪು, ಸಾವುಗಳನ್ನು ಗೆದ್ದವನು), ಹಾಗೂ 23ನೆಯ ಗುಣ 'ಅಮಾನಿ'ಯ ಪೀಠಿಕೆ.",
+      "english": "Continuation of the devotee's 28 traits (up to the 22nd trait, jitashadguna — transcending hunger, thirst, grief, delusion, old age, and death); lead-in to amani (humility).",
+      "characters": []
+    },
+    {
+      "id": 127,
+      "title": "Day - 127/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=8JaZi_lxVl0",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಭಕ್ತನ ಉಳಿದ ಗುಣಗಳು (ಅಮಾನಿ, ಮಾನದ, ಕಲ್ಪ, ಮೈತ್ರ, ಕಾರುಣಿಕ, ಕವಿ — 28 ಗುಣಗಳು ಪೂರ್ಣ), ನವವಿಧ ಭಕ್ತಿ (ಮತ್ಕಥಾ ಶ್ರವಣ, ಸರ್ವ ಲಾಭೋಪಹರಣ, ದಾಸ್ಯ, ಮಮ ಪರ್ವಾನುಮೋದನ, ದೇವಾಲಯದ ಉತ್ಸವ), ಹಾಗೂ ಭಗವಂತನನ್ನು ಪೂಜಿಸುವ 11 ಉಪಾಧಿಗಳ ಪೀಠಿಕೆ.",
+      "english": "Completing the 28 traits (amani, manada, kalpa, maitreya, karunika, kavi); ninefold Bhakti (listening to His stories, offering all gains, servitude, celebrating His festivals); and introduction to the 11 sacred mediums for worshiping the Lord.",
+      "characters": [
+        "Maitreya"
+      ]
+    },
+    {
+      "id": 128,
+      "title": "Day - 128/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=gNF6sdRiMqk",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಭಗವಂತನ ವಿಶೇಷ ಸಾನ್ನಿಧ್ಯವಿರುವ 11 ಪ್ರತಿರೂಪಗಳಲ್ಲಿ ಮೊದಲ 6 ರ ವಿವರಣೆ: ಸೂರ್ಯ (ಕಾಲಗಣನೆ ಮತ್ತು ಗಾಯತ್ರಿ), ಅಗ್ನಿ (ದೇವತೆಗಳ ಮುಖ), ಬ್ರಾಹ್ಮಣ (ಆತ್ಮಜ್ಞಾನಿ), ಗೋವು (ಚ್ಯವನ ಋಷಿ-ನಹುಷ ಪ್ರಸಂಗ ಮತ್ತು ಗೋಮಾತೆಯ ಮಹಿಮೆ), ವೈಷ್ಣವ (ಭಕ್ತ), ಹಾಗೂ ಆಕಾಶ (ದಹರಾಕಾಶ).",
+      "english": "First 6 of the 11 sacred mediums of the Lord's presence: Sun (Surya), Fire (Agni), Brahmin (knower of Brahman), Cow (Go — Chyavana-Nahusha episode), Devotee (Vaishnava), and Space (Akasha / Daharakasha).",
+      "characters": [
+        "Chyavana"
+      ]
+    },
+    {
+      "id": 129,
+      "title": "Day - 129/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=eYzhpLGlSNU",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉಳಿದ 5 ಪ್ರತಿರೂಪಗಳು (ವಾಯು/ಪ್ರಾಣ, ಜಲ, ಭೂಮಿ, ಆತ್ಮ, ಸರ್ವಭೂತಗಳು) ಮತ್ತು ಈ 11 ರ ಪೂಜಾ ವಿಧಾನ (ತ್ರಯೀವಿದ್ಯೆಯಿಂದ ಸೂರ್ಯ, ಹವಿಸ್ಸಿನಿಂದ ಅಗ್ನಿ, ಆತಿಥ್ಯದಿಂದ ಜ್ಞಾನಿ, ಗೋಗ್ರಾಸದಿಂದ ಹಸು, ದಹರಾಕಾಶ ಧ್ಯಾನ ಇತ್ಯಾದಿ); ಸತ್ಸಂಗದ ಶ್ರೇಷ್ಠತೆಯ ಆರಂಭ.",
+      "english": "Remaining 5 mediums (Wind/Prana, Water, Earth, Atman, all beings) and how to worship all 11 (Vedic hymns for Surya, oblations for Agni, hospitality for sages, feeding cows, Daharakasha meditation, etc.); beginning of the supremacy of Satsang.",
+      "characters": []
+    },
+    {
+      "id": 130,
+      "title": "Day - 130/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=-XMQ2gD54Aw",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಸತ್ಸಂಗ ಮತ್ತು ಅನನ್ಯ ಭಕ್ತಿಯ ಮಹಿಮೆ (ಗೋಪಿಕೆಯರು, ವೃತ್ರಾಸುರ, ಪ್ರಹ್ಲಾದ, ಬಲಿ, ಹನುಮಂತ, ಗಜೇಂದ್ರ, ಜಟಾಯು, ಕುಬ್ಜೆ), ನಾಲ್ಕು ವಿಧದ ವಾಕ್ (ಪರಾ, ಪಶ್ಯಂತಿ, ಮಧ್ಯಮಾ, ವೈಖರಿ), ಹಾಗೂ ಸಂಸಾರ ವೃಕ್ಷದ ಪೀಠಿಕೆ.",
+      "english": "Supremacy of Satsang and single-pointed Bhakti (examples of Gopis, Vritra, Prahlada, Bali, Hanuman, Gajendra, Jatayu, Kubja); the four levels of speech (Para, Pashyanti, Madhyama, Vaikhari); and lead-in to the tree of Samsara.",
+      "characters": [
+        "Gopis",
+        "Prahlada",
+        "Bali",
+        "Gajendra",
+        "Hanuman",
+        "Jatayu",
+        "Vritrasura",
+        "Trivakra (Kubja)"
+      ]
+    },
+    {
+      "id": 131,
+      "title": "Day - 131/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=OKHaC6XnJGg",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಸಂಸಾರ ವೃಕ್ಷದ ವರ್ಣನೆ (ದ್ವೇ ಅಸ್ಯ ಬೀಜೇ — ಪಾಪ-ಪುಣ್ಯ, ಆಸೆಗಳ ನೂರು ಬೇರು, ತ್ರಿಗುಣಗಳ ಕಾಂಡ, ಪಂಚಭೂತಗಳ ಕೊಂಬೆ, ಗೃಧ್ರ-ಹಂಸ ಪಕ್ಷಿಗಳು), ವಿದ್ಯಾ ಕುಠಾರದಿಂದ ಅದನ್ನು ಕಡಿಯುವುದು, ಹಾಗೂ ಸತ್ವಗುಣ ವೃದ್ಧಿಗಾಗಿ ಸಾತ್ವಿಕ ಆಹಾರದ ಮಹತ್ವ (ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸರ ಮೂರು ಕಳ್ಳರ ಕಥೆ).",
+      "english": "Uddhava Gita: allegory of the tree of Samsara (two seeds of papa-punya, hundred roots of desires, three-Guna trunks, five-element branches, vulture and swan birds); cutting it with the axe of knowledge; and sattvic diet to cultivate Sattva (illustrated by Ramakrishna Paramahamsa's parable of the three robbers).",
+      "characters": [
+        "Krishna",
+        "Uddhava",
+        "Rama"
+      ]
+    },
+    {
+      "id": 132,
+      "title": "Day - 132/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=4kih2rp3Si4",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಇಂದ್ರಿಯಗಳ ಮೂಲಕ ಸ್ವೀಕರಿಸುವ ಸಾತ್ವಿಕ ಆಹಾರ (ವೇದಾಂತ ಅಧ್ಯಯನ, ಏಕಾಂತವಾಸ, ಬ್ರಾಹ್ಮೀಮುಹೂರ್ತ), ತ್ರಿಗುಣಗಳ ಜಯ, ಹಾಗೂ ಸನಕಾದಿಗಳ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸಲು ಬ್ರಹ್ಮನು ವಾಸುದೇವನನ್ನು ಧ್ಯಾನಿಸುವ ಪ್ರಸಂಗ (ಹಂಸಗೀತೆಯ ಪೀಠಿಕೆ); ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Uddhava Gita: sattvic \"food\" for the mind and senses (Vedanta study, solitude, Brahmi Muhurta); transcending the three Gunas; and Brahma meditating on Vasudeva to answer the Sanakadi sages' question (lead-in to Hamsa Gita); closing of the 7-day series.",
+      "characters": [
+        "Krishna",
+        "Brahma",
+        "Uddhava",
+        "Indra"
+      ]
+    },
+    {
+      "id": 133,
+      "title": "Day - 133/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=fKZqUoK_Umk",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಹಂಸಗೀತೆ (ಸನಕಾದಿ-ಬ್ರಹ್ಮ-ಹಂಸ ಸಂವಾದ): ಮನಸ್ಸು ಮತ್ತು ವಿಷಯಗಳ ಸಂಬಂಧವನ್ನು ಕಡಿದುಕೊಳ್ಳುವ ಬಗೆ, 'ಕೋ ಭವಾನ್?' ಪ್ರಶ್ನೆಗೆ ಹಂಸರೂಪಿ ಪರಮಾತ್ಮನ ಉತ್ತರ (ಜಾತಿ-ಗುಣ-ಕ್ರಿಯೆ-ಸಂಬಂಧಗಳಿಗತೀತವಾದ ಆತ್ಮ), ಹಾಗೂ ಅವಸ್ಥಾತ್ರಯ ವಿಚಾರದ ಪೀಠಿಕೆ.",
+      "english": "Hamsa Gita (Sanakadi–Brahma–Hamsa dialogue): severing the mind's bond with sensory objects; the Lord in swan form answering \"Who are you?\" (the Atman beyond form, quality, action, and relation); and introduction to the three states of consciousness (Avasthatraya).",
+      "characters": [
+        "Brahma"
+      ]
+    },
+    {
+      "id": 134,
+      "title": "Day - 134/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=Uab5NDvt5fU",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಹಂಸಗೀತೆ ಮತ್ತು ಅವಸ್ಥಾತ್ರಯ ವಿಚಾರ: ಜಾಗ್ರತ್, ಸ್ವಪ್ನ, ಸುಷುಪ್ತಿಗಳು ಬುದ್ಧಿವೃತ್ತಿಗಳಾಗಿದ್ದು ಆತ್ಮನು ಕೇವಲ ಸಾಕ್ಷಿ (ತುರೀಯ), ಅಲಾತಚಕ್ರದ ದೃಷ್ಟಾಂತ, ಸಿದ್ಧಪುರುಷನ/ಜೀವನ್ಮುಕ್ತನ ನಡೆ (ಮದಿರಾಮದಾಂಧನ ಉಪಮಾನ), ಹಾಗೂ ಭಕ್ತಿಯೋಗದ ಶ್ರೇಷ್ಠತೆಯ ಕುರಿತು ಉದ್ಧವನ ಪ್ರಶ್ನೆ.",
+      "english": "Hamsa Gita and Avasthatraya: waking, dream, and deep sleep as modifications of the intellect with the Atman as mere witness (Turiya); firebrand circle (alatachakra) analogy; conduct of a realized Siddha; and Uddhava asking about the supremacy of Bhakti Yoga.",
+      "characters": [
+        "Uddhava",
+        "Rama"
+      ]
+    },
+    {
+      "id": 135,
+      "title": "Day - 135/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=-vGGvH1VGgo",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಜೀವನ್ಮುಕ್ತನ ಲಕ್ಷಣದ ಪುನಸ್ಮರಣೆ ಮತ್ತು ಭಕ್ತಿಯೋಗದ ಶ್ರೇಷ್ಠತೆ — ಮೋಕ್ಷಕ್ಕೆ ಸಾಧನವೂ ಸಾಧ್ಯವೂ ಭಕ್ತಿಯೇ ('ಭಕ್ತಿರೇವ ಗರೀಯಸೀ', ಗಜೇಂದ್ರ ಮೋಕ್ಷದ ಉದಾಹರಣೆ).",
+      "english": "Uddhava Gita: recap of the Jivanmukta's traits and the supremacy of Bhakti Yoga as both the means and the goal of liberation (Bhaktireva gariyasi, citing Gajendra Moksha).",
+      "characters": [
+        "Uddhava",
+        "Gajendra"
+      ]
+    },
+    {
+      "id": 136,
+      "title": "Day - 136/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=6TgNUBFCke8",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಭಕ್ತಿಯ ಮೂಲಬೀಜವಾದ ಪ್ರೇಮದ ವಿವಿಧ ರೂಪಗಳು (ಭಕ್ತಿ, ವಾತ್ಸಲ್ಯ, ಕರುಣೆ), ಹಾಗೂ ಧ್ಯಾನಯೋಗದಲ್ಲಿ ಭಗವಂತನ ಸಗುಣ ರೂಪದ (ಕೌಸ್ತುಭ ಮಣಿ, ನೂಪುರ, ಇತ್ಯಾದಿ) ಧ್ಯಾನ ಮತ್ತು ಇಂದ್ರಿಯ ನಿಯಂತ್ರಣ.",
+      "english": "Uddhava Gita: forms of pure love (prema) manifesting as devotion, affection, and compassion; and Dhyana Yoga focusing on the Lord's saguna form (Kaustubha gem, anklets, etc.) alongside sense control.",
+      "characters": [
+        "Uddhava",
+        "Indra"
+      ]
+    },
+    {
+      "id": 137,
+      "title": "Day - 137/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=3i0GqgNQ8Sw",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಆಸನ-ಧ್ಯಾನದ ಪ್ರಾಯೋಗಿಕ ವಿವರಗಳು, ವಿಭೂತಿ ಯೋಗದ (ಅಧ್ಯಾಯ 16) ಮತ್ತು ವರ್ಣಾಶ್ರಮ ಧರ್ಮಗಳ (ಅಧ್ಯಾಯ 17) ಸಂಕ್ಷಿಪ್ತ ಉಲ್ಲೇಖ, ಹಾಗೂ ಸಂಸಾರದ ನಶ್ವರತೆ/ವೈರಾಗ್ಯದ ಪೀಠಿಕೆ.",
+      "english": "Uddhava Gita: practical notes on posture (asana) and meditation; brief summary of Vibhuti Yoga (Ch. 16) and Varnashrama Dharma (Ch. 17); and lead-in to the impermanence of worldly ties.",
+      "characters": [
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 138,
+      "title": "Day - 138/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=zkMfhnEh8Io",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಅಧ್ಯಾಯ 17–18 ರ ಆಯ್ದ ಶ್ಲೋಕಗಳು, ಸಂಸಾರ ಸಂಬಂಧಗಳ ನಶ್ವರತೆ ('ಪುತ್ರದಾರಾಪ್ತಬಂಧೂನಾಂ ಸಂಗಮಃ ಪಾಂಥಸಂಗಮಃ'), ಹಾಗೂ ಯಮಗಳಾದ ಅಹಿಂಸೆ ಮತ್ತು ಸತ್ಯ (ಧರ್ಮರಾಜನ ರಥ ಕುಸಿದ ಪ್ರಸಂಗ).",
+      "english": "Uddhava Gita: selected verses from Ch. 17–18; transience of worldly relationships likened to travelers meeting on a road (pantha-sangama); and the Yamas of Ahimsa and Satya (citing Yudhishthira's chariot sinking).",
+      "characters": [
+        "Uddhava",
+        "Yudhishthira"
+      ]
+    },
+    {
+      "id": 139,
+      "title": "Day - 139/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=ScBiNTz23TQ",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: 12 ಯಮಗಳು (ಅಹಿಂಸೆ, ಸತ್ಯ/ಆಪದ್ಧರ್ಮ, ಅಸ್ತೇಯ, ಅಸಂಗ, ಹ್ರೀ, ಅಸಂಚಯ, ಆಸ್ತಿಕ್ಯ, ಬ್ರಹ್ಮಚರ್ಯ, ಮೌನ, ಸ್ಥೈರ್ಯ, ಕ್ಷಮಾ, ಅಭಯ) ಹಾಗೂ ನಿಯಮಗಳಲ್ಲಿ ಬಾಹ್ಯ, ಆಂತರಿಕ ಮತ್ತು ಅರ್ಥಶೌಚದ ವಿವರಣೆ; ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Uddhava Gita: the 12 Yamas (Ahimsa, Satya, Asteya, Asanga, Hri, Asanchaya, Astikya, Brahmacharya, Mauna, Sthairya, Kshama, Abhaya) and the Niyama of purity (external, internal, and financial); closing of the week's series.",
+      "characters": [
+        "Brahma",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 140,
+      "title": "Day - 140/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=hJ5Ik4cYJ7A",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಭಗವಂತನ ಆಧ್ಯಾತ್ಮಿಕ ಲಕ್ಷಣಗಳ ವ್ಯಾಖ್ಯಾನ — 35 ಮಜಲುಗಳಲ್ಲಿ 7 ರವರೆಗೆ (ವಿಶೇಷವಾಗಿ 'ದಂಡನ್ಯಾಸಃ ಪರಂ ದಾನಂ' — ಪ್ರಾಣಿಗಳಿಗೆ ಹಿಂಸೆ ಮಾಡದಿರುವುದೇ ನಿಜವಾದ ದಾನ), ಹಾಗೂ ತಪಸ್ಸಿನ ವ್ಯಾಖ್ಯಾನದ ('ಕಾಮಸ್ತ್ಯಾಗಸ್ತಪಃ ಸ್ಮೃತಂ') ಪೀಠಿಕೆ.",
+      "english": "Uddhava Gita: Krishna's spiritual definitions of virtues (first 7 of 35, highlighting dandanyasah param danam — non-harming as the highest charity); and lead-in to austerity (tapas) defined as giving up desire.",
+      "characters": [
+        "Krishna",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 141,
+      "title": "Day - 141/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=v-m-L6q24dI",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಉದ್ಧವನ 35 ಪ್ರಶ್ನೆಗಳಲ್ಲಿ 8ರಿಂದ 20ರವರೆಗಿನ ಉತ್ತರಗಳು — ತಪಸ್ಸು, ನಾಚಿಕೆ (ನಿಂದ್ಯ ಕರ್ಮಗಳನ್ನು ಮಾಡದಿರುವುದೇ ನಿಜವಾದ ಹ್ರೀ/ನಾಚಿಕೆ), ಹಾಗೂ ಶ್ರೀ (ಸಂಪತ್ತು) ಕುರಿತಾದ ಪ್ರಶ್ನೆಯ ಪೀಠಿಕೆ.",
+      "english": "Uddhava Gita: Krishna's answers to questions 8–20 of Uddhava's 35 questions — austerity (tapas), true modesty (hri — refraining from blameworthy acts), and lead-in to what constitutes true wealth (shri).",
+      "characters": [
+        "Krishna",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 142,
+      "title": "Day - 142/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=FCjF4W8a7_k",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಉದ್ಧವನ 21ರಿಂದ 35ರವರೆಗಿನ ಪ್ರಶ್ನೆಗಳ ಸಮಾಪ್ತಿ — ವಿಶೇಷವಾಗಿ 'ಈಶ್ವರ' (ಪ್ರಭು) ಯಾರು ಎಂಬ 35ನೇ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ: ತ್ರಿಗುಣಗಳಿಗೆ (ಸತ್ವ, ರಜಸ್ಸು, ತಮಸ್ಸು) ಅಧೀನನಾಗದ ಗುಣಾತೀತನೇ ನಿಜವಾದ ಈಶ್ವರ.",
+      "english": "Uddhava Gita: concluding questions 21–35 — culminating in the 35th question on who is a true Ishwara (master): one whose intellect is unattached to the three Gunas (gunatita).",
+      "characters": [
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 143,
+      "title": "Day - 143/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=0rkMUAh_MmU",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ವಿಧಿ-ನಿಷೇಧಗಳ (ಗುಣ-ದೋಷಗಳ) ಕುರಿತು ಉದ್ಧವನ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ — ಅಹಂಕಾರ ಮತ್ತು ಕರ್ತೃತ್ವ ಬುದ್ಧಿ ಇರುವವರಿಗೆ ಮಾತ್ರ ವಿಧಿ-ನಿಷೇಧ ಹಾಗೂ ಪುಣ್ಯ-ಪಾಪಗಳು; ಎಲ್ಲೆಡೆ ಭಗವಂತನನ್ನೇ ಕಾಣುವ ಏಕಾಂತ ಭಕ್ತನಿಗೆ ಹೃದಯ ಗ್ರಂಥಿ ಭೇದನವಾಗಿ ('ಭಿದ್ಯತೇ ಹೃದಯಗ್ರಂಥಿಃ...') ವಿಧಿ-ನಿಷೇಧಗಳ ಬಂಧನವಿಲ್ಲ.",
+      "english": "Uddhava Gita: answering Uddhava on Vedic injunctions and prohibitions (vidhi-nishedha) — they bind only those with ego and doership; for the devotee who sees the Lord everywhere, the knot of the heart is severed (bhidyate hridayagranthih) and they transcend papa-punya.",
+      "characters": [
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 144,
+      "title": "Day - 144/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=NGHzpFA6-nQ",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಮಾನವ ದೇಹದ ದುರ್ಲಭತೆ (ಕೇನೋಪನಿಷತ್ತಿನ ಉಲ್ಲೇಖ), ವೇದಗಳ ಅಂತಿಮ ತಾತ್ಪರ್ಯ (ಉಪಫಲ vs. ಮೋಕ್ಷ/ಶ್ರೇಯಸ್ಸು), ಪ್ರಕೃತಿ-ಪುರುಷ ವಿವೇಕ (ಪರಾ ಮತ್ತು ಅಪರಾ ಪ್ರಕೃತಿ), ಹಾಗೂ ಸೂಕ್ಷ್ಮ ಶರೀರದ ಪ್ರಯಾಣ ಮತ್ತು ಪುನರ್ಜನ್ಮ (ನದಿ ಪ್ರವಾಹ ಮತ್ತು ದೀಪ ಜ್ವಾಲೆಯ ದೃಷ್ಟಾಂತ).",
+      "english": "Uddhava Gita: rarity of human birth (citing Kena Upanishad); the Vedas' ultimate goal (moksha vs. secondary rewards); distinguishing Prakriti and Purusha; and transmigration of the subtle body (river-current and lamp-flame analogies).",
+      "characters": [
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 145,
+      "title": "Day - 145/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=DwjuDsKA-90",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಭಿಕ್ಷು ಗೀತೆ (ಅವಂತಿ ದೇಶದ ಕದರ್ಯ ಬ್ರಾಹ್ಮಣನ ಕಥೆ) — ಸಂಪತ್ತಿನಿಂದ ಆಗುವ 15 ಅನರ್ಥಗಳು (ಸ್ತೇಯ, ಹಿಂಸೆ, ಅನೃತ, ದಂಭ, ಕಾಮ, ಕ್ರೋಧ ಇತ್ಯಾದಿ), ಹಾಗೂ ದುರ್ಜನರ ನಿಂದನೆ/ಅಪಮಾನಗಳನ್ನು ಸಹಿಸಿಕೊಂಡು ಮನಸ್ಸನ್ನು ಭಗವಂತನಲ್ಲಿ ನೆಲೆಗೊಳಿಸುವ ಉಪದೇಶ.",
+      "english": "Uddhava Gita: Bhikshu Geeta (story of the miserly Brahmin of Avanti) — the 15 evils stemming from hoarded wealth (theft, violence, falsehood, pride, lust, anger, etc.); and enduring ridicule and insults by fixing the mind on the Lord.",
+      "characters": [
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 146,
+      "title": "Day - 146/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=s1arROZW93U",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಭಿಕ್ಷು ಗೀತೆಯ ಸಮಾಪ್ತಿ ಹಾಗೂ ಜಯನಗರದ ನಿಕಿತಾ ನಾಗರಾಜ್ ದತ್ತಿ ಸಪ್ತಾಹದ ಮಂಗಳ (ಕೃಷ್ಣ-ಉದ್ಧವ ಜ್ಞಾನ ಸಂದೇಶದ ಸ್ಮರಣೆ).",
+      "english": "Uddhava Gita: conclusion of Bhikshu Geeta and closing of the 7-day Nikita Nagaraj endowment series with reflections on Krishna's guidance to Uddhava.",
+      "characters": [
+        "Krishna",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 147,
+      "title": "Day - 147/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=manIxOFlS0g",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಸತ್ವ, ರಜಸ್ಸು, ತಮೋಗುಣಗಳ ವಿಸ್ತಾರ, ಹಾಗೂ ಮನಸ್ಸನ್ನು ನಿಸ್ಸಂಗ ಮತ್ತು ಶುದ್ಧಗೊಳಿಸಲು ಸತ್ಸಂಗದ ('ಸತ್ಸಂಗತ್ವೇ ನಿಸ್ಸಂಗತ್ವಂ') ಅವಶ್ಯಕತೆ; ಸಂತರ/ಸಜ್ಜನರ ಲಕ್ಷಣಗಳ ಪೀಠಿಕೆ.",
+      "english": "Uddhava Gita: deeper look at Sattva, Rajas, and Tamas; the need for Satsang to cultivate detachment and purity (satsangatve nissangatvam); and lead-in to the traits of true saints.",
+      "characters": [
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 148,
+      "title": "Day - 148/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=KJI5fw9P7Cc",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಪುರೂರವನ ವೈರಾಗ್ಯದ ಉಲ್ಲೇಖ, ಹಾಗೂ ಈ ಸಂಸಾರವು ನಿಜವಾಗಿ ಯಾರಿಗೆ — ನಿಸ್ಸಂಗನಾದ ಆತ್ಮನಿಗೋ ಅಥವಾ ಜಡವಾದ ದೇಹಕ್ಕೋ ಎಂಬ ಉದ್ಧವನ ಮೂಲಭೂತ ಪ್ರಶ್ನೆ.",
+      "english": "Uddhava Gita: reference to Pururavas' detachment; and Uddhava's core question on whom Samsara actually belongs to — the unattached Atman or the inert body.",
+      "characters": [
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 149,
+      "title": "Day - 149/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=i-BsUvnZPVU",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆ: ಆತ್ಮ-ದೇಹ ವಿವೇಕದ ಮುಂದುವರಿಕೆ, ಹಾಗೂ ಕಠಿಣವಾದ ಯೋಗಮಾರ್ಗದ ಬದಲಿಗೆ ಸಾಮಾನ್ಯ ಜನರೂ ಸುಲಭವಾಗಿ ಭಗವಂತನನ್ನು ಸೇರಬಹುದಾದ ಸರಳ ಮಾರ್ಗವನ್ನು ತಿಳಿಸಬೇಕೆಂಬ ಉದ್ಧವನ ಕಳಕಳಿಯ ಪ್ರಾರ್ಥನೆ.",
+      "english": "Uddhava Gita: continuing body–Atman discrimination; and Uddhava earnestly asking Krishna for an easier path than rigorous Yoga so ordinary people can readily attain the Lord.",
+      "characters": [
+        "Krishna",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 150,
+      "title": "Day - 150/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=EXhzCYwv61Y",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವ ಗೀತೆಯ ಸಮಾಪ್ತಿ (ಅಧ್ಯಾಯ 29): ಎಲ್ಲ ಕರ್ಮಗಳನ್ನೂ ಭಗವಂತನಿಗಾಗಿ ಮಾಡುವುದು ಮತ್ತು ಸರ್ವಭೂತಗಳಲ್ಲಿ ಬ್ರಹ್ಮದರ್ಶನ, 'ಅಪ್ಯುದ್ಧವ ತ್ವಯಾ ಬ್ರಹ್ಮ ಸಮವಧಾರಿತಂ' (ಮೋಹನಾಶ), ಕೃಷ್ಣನ ಪಾದಗಳಲ್ಲಿ ಉದ್ಧವನ ಕಣ್ಣೀರಿನ ನಮಸ್ಕಾರ, ಹಾಗೂ ಬದರಿಕಾಶ್ರಮಕ್ಕೆ ತೆರಳಲು ಕೃಷ್ಣನ ಆಜ್ಞೆ.",
+      "english": "Conclusion of Uddhava Gita (Ch. 29): performing all actions for the Lord and seeing Brahman in all beings; Krishna confirming Uddhava's delusion is gone; Uddhava weeping at Krishna's feet; and Krishna instructing him to proceed to Badarikashrama.",
+      "characters": [
+        "Krishna",
+        "Brahma",
+        "Uddhava"
+      ]
+    },
+    {
+      "id": 151,
+      "title": "Day - 151/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=G5VinDWapKs",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಉದ್ಧವನ ವಿದಾಯ (ಕೃಷ್ಣನ ಪಾದುಕೆಗಳನ್ನು ತಲೆಯಲ್ಲಿ ಹೊತ್ತು ಬದರಿಗೆ ಪ್ರಯಾಣ), ಪ್ರಭಾಸ ಕ್ಷೇತ್ರದಲ್ಲಿ ಯಾದವರ ಯಾದವೀ ಕಲಹ (ಮಹಾಪಾನ, ಎರಕ ಹುಲ್ಲು), ಬಲರಾಮನ ನಿರ್ಯಾಣ, ಹಾಗೂ ಅಶ್ವತ್ಥ ವೃಕ್ಷದ ಬುಡದಲ್ಲಿ ಚತುರ್ಭುಜ ರೂಪದಿಂದ ಶ್ರೀಕೃಷ್ಣ ಆಸೀನನಾದ ಪ್ರಸಂಗ.",
+      "english": "Uddhava's emotional farewell (carrying Krishna's padukas on his head to Badarikashrama); the Yadava clash at Prabhasa (eraka reeds and mahapana); Balarama's departure; and Krishna seated under the Ashvattha (Pipal) tree in His four-armed form.",
+      "characters": [
+        "Krishna",
+        "Balarama",
+        "Uddhava",
+        "Rama"
+      ]
+    },
+    {
+      "id": 152,
+      "title": "Day - 152/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=h72losRTYzk",
+      "canto": "ಸ್ಕಂಧ 11 (Canto 11)",
+      "kannada": "ಏಕಾದಶ ಸ್ಕಂಧದ ಸಮಾಪ್ತಿ (ಅಧ್ಯಾಯ 30–31): ಶ್ರೀಕೃಷ್ಣನ ದಿವ್ಯ ರೂಪದ ವರ್ಣನೆ ಮತ್ತು ಅವತಾರ ಪರಿಸಮಾಪ್ತಿ (ನಿರ್ಯಾಣ), 'ಪಾರಮಹಂಸ ಸಂಹಿತಾ' ಎಂಬ ಭಾಗವತದ ಮಹಿಮೆ, ಹಾಗೂ ಮಂಗಳಕರ ಸಮಾಪ್ತಿಗಾಗಿ ವಸುದೇವ-ದೇವಕಿಯರಿಗೆ ದರ್ಶನ ನೀಡಿದ ಕೃಷ್ಣಾವತಾರದ ಶ್ಲೋಕ ಪಠಣ.",
+      "english": "Conclusion of Canto 11 (Chapters 30–31): Krishna's divine form and withdrawal (Niryana); the glory of Bhagavata as Paramahamsa Samhita; and reciting Krishna's birth-form verse (tam adbhutam balakam...) for an auspicious close.",
+      "characters": [
+        "Krishna",
+        "Devaki"
+      ]
+    },
+    {
+      "id": 153,
+      "title": "Day - 153/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=eKq4TqzQmKc",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ದ್ವಾದಶ ಸ್ಕಂಧದ (12ನೇ ಸ್ಕಂಧ) ಶುಭಾರಂಭ: ಏಕಾದಶ ಸ್ಕಂಧದ ಅವಲೋಕನ (7 ಸಪ್ತಾಹಗಳು), ಭವಿಷ್ಯದ ರಾಜವಂಶಗಳ ಉಲ್ಲೇಖ, ಹಾಗೂ ಶುಕಾಚಾರ್ಯರಲ್ಲಿ ಪರೀಕ್ಷಿತನ ಪ್ರಶ್ನೆಗಳೊಂದಿಗೆ ಸಪ್ತಾಹದ ಮಂಗಳ.",
+      "english": "Auspicious opening of Canto 12: recap of Canto 11 (spanning seven 7-day series); overview of future royal dynasties; and Parikshit's questions to Shukacharya closing the week's series.",
+      "characters": [
+        "Parikshit",
+        "Shukacharya"
+      ]
+    },
+    {
+      "id": 154,
+      "title": "Day - 154/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=Wz-my-VMMlQ",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ದ್ವಾದಶ ಸ್ಕಂಧ: ಭೂಮಿಗೀತೆ (ಪೃಥ್ವಿಗೀತೆ — ರಾಜರುಗಳ ಅಹಂಕಾರ ಮತ್ತು ಭೂಮಿಯ ನಗು), ಹಾಗೂ ಯುಗಧರ್ಮಗಳು — ಕೃತ, ತ್ರೇತಾ, ದ್ವಾಪರ, ಕಲಿಯುಗಗಳಲ್ಲಿ ಮಾನವರ ಮನೋಧರ್ಮದ ಬದಲಾವಣೆ.",
+      "english": "Canto 12: Bhumi Geeta (Prithvi Geeta — the Earth reflecting on kings who claim her); and the Yuga Dharmas illustrating how human temperament shifts across Krita, Treta, Dvapara, and Kali yugas.",
+      "characters": []
+    },
+    {
+      "id": 155,
+      "title": "Day - 155/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=TzEImLAny_A",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ಕಲಿಯುಗದ ಲಕ್ಷಣಗಳು (ನಾಲ್ಕು ಆಶ್ರಮಗಳ ಕುಸಿತ, ಹಣಕ್ಕಾಗಿ ಕಲಹ, ತಂದೆ-ತಾಯಿಯರ ನಿರ್ಲಕ್ಷ್ಯ, ಭಗವತ್ ಚಿಂತನೆಯಿಂದ ವಿಮುಖತೆ), ಹಾಗೂ ಕಲಿಯುಗದ ಏಕೈಕ ಮಹಾಗುಣ: ಕೃಷ್ಣನ ನಾಮಸಂಕೀರ್ತನೆಯಿಂದ ಮುಕ್ತಿ ('ಕಲೇರ್ದೋಷನಿಧೇ ರಾಜನ್ ಅಸ್ತಿ ಹ್ಯೇಕೋ ಮಹಾನ್ ಗುಣಃ').",
+      "english": "Characteristics of Kali Yuga (decline of the four ashramas, quarrels over wealth, neglecting elders, turning away from God); and its one supreme virtue: liberation through chanting Krishna's names (Kirtanadeva Krishnasya).",
+      "characters": [
+        "Krishna"
+      ]
+    },
+    {
+      "id": 156,
+      "title": "Day - 156/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=t7-c7hs-YW0",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ಯುಗಧರ್ಮ, ಕಲ್ಪ ಮತ್ತು ಪ್ರಳಯದ ವಿಚಾರ: ನಿತ್ಯ, ನೈಮಿತ್ತಿಕ, ಪ್ರಾಕೃತಿಕ ಪ್ರಳಯಗಳ ವಿವರಣೆ, ಹಾಗೂ ಮಾಯೆಯಿಂದ ನಾನಾರೂಪವಾಗಿ ತೋರುವ ಏಕೈಕ ಪರತತ್ವ.",
+      "english": "Yuga Dharma, Kalpa, and Pralaya: explanation of Nitya, Naimittika, and Prakritika dissolutions; and the one Supreme Reality appearing as many through Maya.",
+      "characters": []
+    },
+    {
+      "id": 157,
+      "title": "Day - 157/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=TRQnAWbjq9o",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ನಾಲ್ಕನೆಯ ಪ್ರಳಯವಾದ ಆತ್ಯಂತಿಕ ಪ್ರಳಯ (ಆಂತರಿಕ ಜ್ಞಾನೋದಯ/ಮೋಕ್ಷ), ಶುಕಾಚಾರ್ಯರಿಂದ ಪರೀಕ್ಷಿತನ ಎಲ್ಲ ಪ್ರಶ್ನೆಗಳಿಗೂ ಉತ್ತರ ಸಮಾಪ್ತಿ, ಹಾಗೂ ಪರೀಕ್ಷಿತನ ಕೃತಾರ್ಥ ಮೌನ.",
+      "english": "The fourth dissolution, Atyantika Pralaya (ultimate inner liberation); Shukacharya completing all answers to Parikshit; and Parikshit's serene, fulfilled silence.",
+      "characters": [
+        "Parikshit",
+        "Shukacharya"
+      ]
+    },
+    {
+      "id": 158,
+      "title": "Day - 158/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=slNNO-z13GU",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ಪರೀಕ್ಷಿತನ ಮೋಕ್ಷ (ತಕ್ಷಕ ದಂಶನ), ಜನಮೇಜಯನ ಸರ್ಪಯಾಗ (ಸರ್ಪಸತ್ರ), ತಕ್ಷಕನು ಇಂದ್ರನ ಸಿಂಹಾಸನವನ್ನು ಆಶ್ರಯಿಸುವುದು, ಹಾಗೂ ದೇವಗುರು ಬೃಹಸ್ಪತಿಯವರ ಆಗಮನ ಮತ್ತು ಉಪದೇಶದಿಂದ ಸರ್ಪಯಾಗದ ವಿರಾಮ.",
+      "english": "Parikshit's liberation (bite of Takshaka); Janamejaya's serpent sacrifice (Sarpa Yaga); Takshaka clinging to Indra's throne; and Brihaspati arriving to stop the sacrifice after revealing Parikshit attained liberation.",
+      "characters": [
+        "Parikshit",
+        "Indra",
+        "Rama",
+        "Janamejaya",
+        "Takshaka"
+      ]
+    },
+    {
+      "id": 159,
+      "title": "Day - 159/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=oGJ6Cvrblug",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ಬೃಹಸ್ಪತಿ-ಜನಮೇಜಯ ಸಂವಾದದ ಪುನಸ್ಮರಣೆ ('ಒಬ್ಬ ತಪ್ಪು ಮಾಡಿದರೆ ಎಲ್ಲರಿಗೂ ಶಿಕ್ಷೆ ಸರಿಯಲ್ಲ'), 18 ಪುರಾಣಗಳ ಹೆಸರುಗಳ ಉಲ್ಲೇಖ, ಹಾಗೂ ಮಾರ್ಕಂಡೇಯ ಮುನಿಯ ಪ್ರಸಂಗದ ಪೀಠಿಕೆ.",
+      "english": "Recap of Brihaspati's counsel to Janamejaya (not punishing the innocent for one's fault); listing the 18 Puranas; and lead-in to the story of Sage Markandeya.",
+      "characters": [
+        "Markandeya",
+        "Janamejaya"
+      ]
+    },
+    {
+      "id": 160,
+      "title": "Day - 160/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=Mkw1l9HB1xQ",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ಮಾರ್ಕಂಡೇಯ ಮುನಿಯ ಚಿಂತನೆ, ಶಯನೀ ಏಕಾದಶಿ ಮತ್ತು ಗುರುಪೂರ್ಣಿಮೆಯ ಮಹತ್ವ, ಹಾಗೂ ವೇದವ್ಯಾಸರ ಸ್ಮರಣೆಯೊಂದಿಗೆ ಸಪ್ತಾಹದ ಮಂಗಳ (ಆಗಸ್ಟ್‌ನಲ್ಲಿ ಸರಣಿ ಮಂಗಳ ಮತ್ತು ಮುಂದಿನ ಉಪನಿಷತ್ ಸರಣಿಯ ಸೂಚನೆ).",
+      "english": "Reflections on Sage Markandeya, Shayani Ekadashi, and Guru Purnima; closing of the 7-day series dedicated to Vedavyasa (noting the series finale ahead and an upcoming Upanishad series).",
+      "characters": [
+        "Vedavyasa",
+        "Markandeya"
+      ]
+    },
+    {
+      "id": 161,
+      "title": "Day - 161/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=FSOg4sz39fM",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ದ್ವಾದಶ ಸ್ಕಂಧ (ಅಧ್ಯಾಯ 9): ಮಾರ್ಕಂಡೇಯ ಮುನಿಯ ಚರಿತ್ರೆ (ಪುಷ್ಪಭದ್ರಾ ನದಿಯ ತೀರದಲ್ಲಿ ತಪಸ್ಸು, ವರ ಬೇಡದ ಭಕ್ತಿ), ನಾರಾಯಣನ ದರ್ಶನ, ಹಾಗೂ ಶಿವ-ಪಾರ್ವತಿಯರ ಆಗಮನ (ಹರಿಹರ ಅಭೇದ ತತ್ವ).",
+      "english": "Canto 12 (Ch. 9): Story of Sage Markandeya (penance by the Pushpabhadra river, declining worldly boons), vision of Narayana, and arrival of Shiva and Parvati (emphasizing non-difference between Hari and Hara).",
+      "characters": [
+        "Shiva",
+        "Vishnu",
+        "Markandeya"
+      ]
+    },
+    {
+      "id": 162,
+      "title": "Day - 162/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=V4Z9XBc8gfM",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ದ್ವಾದಶ ಸ್ಕಂಧ (ಅಧ್ಯಾಯ 10): ಮಾರ್ಕಂಡೇಯ ಮುನಿಯ ಆಶ್ರಮದಲ್ಲಿ ಶಿವ-ಪಾರ್ವತಿ ದರ್ಶನ, ಮಾರ್ಕಂಡೇಯನ ಚರಿತ್ರೆಯ ಫಲಶ್ರುತಿ (ಕರ್ಮವಾಸನೆಯ ಸಡಿಲಿಕೆ ಮತ್ತು ಅಲಂಭಾವ), ಹಾಗೂ ಮುಂದಿನ ಉಪಸಂಹಾರದ ಪೀಠಿಕೆ.",
+      "english": "Canto 12 (Ch. 10): Shiva and Parvati blessing Markandeya at his hermitage; phalashruti of Markandeya's story (loosening of karma-vasanas and cultivating contentment); and lead-in to the Bhagavata epilogue.",
+      "characters": [
+        "Shiva",
+        "Markandeya"
+      ]
+    },
+    {
+      "id": 163,
+      "title": "Day - 163/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=dCbH6WVWkwU",
+      "canto": "ಸ್ಕಂಧ 12 (Canto 12)",
+      "kannada": "ದ್ವಾದಶ ಸ್ಕಂಧದ (ಅಧ್ಯಾಯ 13) ಮತ್ತು ಮೂಲ ಭಾಗವತದ 12 ಸ್ಕಂಧಗಳ ಸಮಾಪ್ತಿ: ಸೂತಪುರಾಣಿಕರಿಂದ ಗ್ರಂಥದ ಉಪಸಂಹಾರ, 'ತ್ವದೀಯಂ ವಸ್ತು ಗೋವಿಂದ ತುಭ್ಯಮೇವ ಸಮರ್ಪಯೇ' (ಭಗವಂತನ ಪಾದಪದ್ಮಗಳಲ್ಲಿ ಶಾಶ್ವತ ಭಕ್ತಿಯ ಪ್ರಾರ್ಥನೆ), ಹಾಗೂ ಪದ್ಮಪುರಾಣದ ಭಾಗವತ ಮಾಹಾತ್ಮ್ಯದ ಪೀಠಿಕೆ.",
+      "english": "Conclusion of Canto 12 (Ch. 13) and all 12 Cantos of Srimad Bhagavatam: Suta's epilogue, offering the entire work back to the Lord (Tvadiyam vastu Govinda... praying for unwavering devotion), and lead-in to the Bhagavata Mahatmya from Padma Purana.",
+      "characters": [
+        "Krishna",
+        "Suta Puranika"
+      ]
+    },
+    {
+      "id": 164,
+      "title": "Day - 164/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=PvBl1rmk_oE",
+      "canto": "ಭಾಗವತ ಮಾಹಾತ್ಮ್ಯ (ಪದ್ಮಪುರಾಣ)",
+      "kannada": "ಭಾಗವತ ಮಾಹಾತ್ಮ್ಯ (ಪದ್ಮಪುರಾಣ ಉತ್ತರಖಂಡ): ಸ್ಕಂದ ಮತ್ತು ಪದ್ಮ ಪುರಾಣಗಳಲ್ಲಿ ಭಾಗವತದ ಪ್ರಶಂಸೆ, ನಾರದ ಮುನಿಗಳಿಗೆ ಭಕ್ತಿದೇವಿಯ ದರ್ಶನ (ಭಕ್ತಿ ತರುಣಿಯಾಗಿದ್ದು, ಮಕ್ಕಳಾದ ಜ್ಞಾನ ಮತ್ತು ವೈರಾಗ್ಯ ವೃದ್ಧರಾಗಿರುವ ವಿಚಿತ್ರ ಸ್ಥಿತಿ) ಮತ್ತು ಭಕ್ತಿ-ನಾರದ ಸಂವಾದ.",
+      "english": "Bhagavata Mahatmya (Padma Purana): praise of Bhagavatam in Skanda and Padma Puranas; Narada encountering Bhakti Devi (young herself while her sons Jnana and Vairagya lie aged and weak), and their dialogue.",
+      "characters": [
+        "Narada",
+        "Bhakti Devi"
+      ]
+    },
+    {
+      "id": 165,
+      "title": "Day - 165/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=_dRYCv4TiFE",
+      "canto": "ಭಾಗವತ ಮಾಹಾತ್ಮ್ಯ (ಪದ್ಮಪುರಾಣ)",
+      "kannada": "ಭಾಗವತ ಮಾಹಾತ್ಮ್ಯ: ಭಕ್ತಿ, ಜ್ಞಾನ, ವೈರಾಗ್ಯಗಳ ತಾತ್ವಿಕ ಅರ್ಥ, ಹಾಗೂ ಕಲಿಯುಗದಲ್ಲಿ ಭಾಗವತ ಸಪ್ತಾಹ ಶ್ರವಣದ ಮಹಿಮೆ — ಯಜ್ಞ, ವ್ರತ, ತಪಸ್ಸು, ತೀರ್ಥ, ಯೋಗ ಮತ್ತು ಧ್ಯಾನಗಳಿಗಿಂತಲೂ ಸಪ್ತಾಹ ಶ್ರವಣ ಶ್ರೇಷ್ಠ ('ಸಪ್ತಾಹೋ ಗರ್ಜತಿ...').",
+      "english": "Bhagavata Mahatmya: philosophical meaning of Bhakti, Jnana, and Vairagya; and the unmatched glory of the 7-day Saptaha recitation over sacrifices, vows, austerity, pilgrimage, yoga, and meditation.",
+      "characters": []
+    },
+    {
+      "id": 166,
+      "title": "Day - 166/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=eixmaHCGu0c",
+      "canto": "ಭಾಗವತ ಮಾಹಾತ್ಮ್ಯ (ಪದ್ಮಪುರಾಣ)",
+      "kannada": "ಭಾಗವತ ಮಾಹಾತ್ಮ್ಯ: ಸನಕಾದಿಗಳ ಆಗಮನ, ಗೋಕರ್ಣ ಮತ್ತು ಧುಂಧುಕಾರಿಯ ಕಥೆ — ಶ್ರಾವಣ ಮಾಸದಲ್ಲಿ ಗೋಕರ್ಣನ ಪುನಃ ಸಪ್ತಾಹ ಪ್ರವಚನ, ಏಕಾಗ್ರತೆಯಿಂದ ಕೇಳಿದವರಿಗೆ ಮಾತ್ರ ಮೋಕ್ಷಪ್ರಾಪ್ತಿ (ಹವಿಷ್ಯಾನ್ನ ನಿಯಮ ಮತ್ತು ವಿಷ್ಣುದೂತರ ವಿವರಣೆ).",
+      "english": "Bhagavata Mahatmya: arrival of the Sanakadi sages; the story of Gokarna and Dhundhukari — Gokarna repeating the Saptaha in Shravana month, showing that attentive listening yields liberation (explained by the messengers of Vishnu).",
+      "characters": [
+        "Vishnu",
+        "Gokarna",
+        "Dhundhukari"
+      ]
+    },
+    {
+      "id": 167,
+      "title": "Day - 167/167 Srimadbhagavata",
+      "url": "http://www.youtube.com/watch?v=YlOgCBxSzaI",
+      "canto": "ಭಾಗವತ ಮಾಹಾತ್ಮ್ಯ / ಮಂಗಳ",
+      "kannada": "167 ದಿನಗಳ (24 ಸಪ್ತಾಹಗಳ) ಶ್ರೀಮದ್ಭಾಗವತ ಪ್ರವಚನ ಸರಣಿಯ ಮಹಾಮಂಗಳ: ಗೋಖಲೆ ಸಾರ್ವಜನಿಕ ವಿಚಾರ ಸಂಸ್ಥೆಯಲ್ಲಿ ಸನ್ಮಾನ, ಗ್ರಂಥದ ಸಾರಾವಲೋಕನ, ಹಾಗೂ ವಾಸುದೇವನ ಪಾದತಲದಲ್ಲಿ ವಾಕ್ಪುಷ್ಪಗಳ ಸಮರ್ಪಣೆಯೊಂದಿಗೆ ಸರಣಿಯ ಪೂರ್ಣಾಹುತಿ.",
+      "english": "Grand finale (Mangala) of the 167-day (24-week) Srimad Bhagavata lecture series at Gokhale Institute of Public Affairs: summary reflections, honors, and dedicating the entire discourse at the feet of Vasudeva.",
+      "characters": [
+        "Krishna"
+      ]
+    }
+  ]
+}
